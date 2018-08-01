@@ -1,1 +1,3 @@
-Welcome to the myFastway.ApiClient wiki!
+The following Endpoints are available within the myFastway API
+
+* Contacts
