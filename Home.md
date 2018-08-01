@@ -1,3 +1,3 @@
 The following Endpoints are available within the myFastway API
 
-* [Contacts](/Contacts)
+* [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts)
