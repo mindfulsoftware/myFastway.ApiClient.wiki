@@ -5,9 +5,9 @@ The recommended practice for authentication is to:
 1. Make a call to the API
 2. Check the response status code (401 indicates missing or expired token)
 3. If a 401 response is returned:
-     a) obtain a new token via the **/connect/token** endpoint
-     b) retry initial call
-     c) further errors are indicative of a more serious error, at this point the retry loop should exit
+    1. obtain a new token via the **/connect/token** endpoint
+    2. retry initial call
+    3. further errors are indicative of a more serious error, at this point the retry loop should exit
      
 
 
