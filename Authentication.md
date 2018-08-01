@@ -1,0 +1,1 @@
+The API is secured using the OAuth protocols
