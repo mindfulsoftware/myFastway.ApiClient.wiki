@@ -33,20 +33,16 @@ The HttpClient method requires more setup, the key points being:
 2. Parsing the result to return the **access_token** 
 
 ```csharp
-using (var httpClient = new HttpClient()) {
+var content = new StringContent($"grant_type=client_credentials&client_id={clientId}&scope={scope}&client_secret={secret}");
+content.Headers.ContentType = new MediaTypeHeaderValue("application/x-www-form-urlencoded");
 
-	var content = new StringContent($"grant_type=client_credentials&client_id={clientId}&scope={scope}&client_secret={secret}");
-	content.Headers.ContentType = new MediaTypeHeaderValue("application/x-www-form-urlencoded");
+var response = await httpClient.PostAsync($"{authority}/connect/token", content);
 
-	var response = await httpClient.PostAsync($"{authority}/connect/token", content);
-
-	if (response.IsSuccessStatusCode) {
-		var result = await response.Content.ReadAsStringAsync();
-		return JObject.Parse(result)["access_token"].ToString();
-	}
-
-	return null;
-
+if (response.IsSuccessStatusCode) {
+	var result = await response.Content.ReadAsStringAsync();
+	return JObject.Parse(result)["access_token"].ToString();
 }
+
+return null;
 ```
  
