@@ -10,5 +10,23 @@ The recommended practice for authentication is to:
     3. further errors are indicative of a more serious error, at this point the retry loop should exit
      
 
+## Using Discovery
+The easiest way to wire up Authentication is to use [Identity Server Token Validation](https://github.com/IdentityServer/IdentityServer4.AccessTokenValidation) helper library.  A token can be retrieved is a few lines of code:
+
+```csharp
+var discoveryClient = new DiscoveryClient(authority) {
+Policy = new DiscoveryPolicy { RequireHttps = true }
+};
+
+var disco = await discoveryClient.GetAsync();
+
+var tokenClient = new TokenClient(disco.TokenEndpoint, clientId, secret);
+return (await tokenClient.RequestClientCredentialsAsync(scope)).AccessToken;
+``` 
+
+
+
+## Using HttpClient
+
 
  
