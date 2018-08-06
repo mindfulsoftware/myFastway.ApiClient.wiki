@@ -1,1 +1,4 @@
-todo
+## Endpoints
+### serviced-by
+### validate
+### localities
