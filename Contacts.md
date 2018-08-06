@@ -10,7 +10,7 @@ Endpoint  | Verb | Paging | Description
 /api/contacts/{contactId} | DELETE|| deletes a contact for a given Id
 
 
-## Response Object
+## Contact Object
 
 ```json
 {
