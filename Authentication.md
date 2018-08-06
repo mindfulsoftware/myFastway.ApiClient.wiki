@@ -15,7 +15,7 @@ The easiest way to wire up Authentication is to use [Identity Server Token Valid
 
 ```csharp
 var discoveryClient = new DiscoveryClient(authority) {
-Policy = new DiscoveryPolicy { RequireHttps = true }
+    Policy = new DiscoveryPolicy { RequireHttps = true }
 };
 
 var disco = await discoveryClient.GetAsync();
