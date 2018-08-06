@@ -35,13 +35,13 @@ Endpoint  | Verb | Paging | Description
 		"lat": 0,
 		"lng": 0,
 		"userCreated": false,
-		"hash": ""
+		"hash": "",
 		"updatedOn": "",
-		"updatedBy": "",
+		"updatedBy": ""
 	}
-	"hash": ""
+	"hash": "",
 	"version": "",
 	"updatedOn": "",
-	"updatedBy": "",
+	"updatedBy": ""
 }
 ```
