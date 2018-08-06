@@ -7,9 +7,10 @@ Please see the [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Authen
 ## Endpoints
 The following Endpoints are available within the myFastway API:
 
-Endpoint  | GET | POST | PUT | DELETE
---------- | :---:| :---:| :---:| :---:
-[Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) | X | X | X | X
+Endpoint  | GET | POST | PUT | DELETE | Other 
+--------- | :---:| :---:| :---:| :---: | :---
+[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Addresses) | X | X | X | X | serviced-by, validate, localities
+[Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) | X | X | X | X | search
 
 
 ## Paging
