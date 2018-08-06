@@ -1,7 +1,5 @@
 ## Endpoints
 
-## Endpoints
-
 Endpoint  | Verb | Paging | Description
 --------- |--------|:------:|------------
 /api/contacts/ | GET|Y| Returns all contacts
