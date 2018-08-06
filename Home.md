@@ -52,5 +52,19 @@ or an array (for multiple results)
 }
 ```
 
+## Response Error Object
+In cases where a bad request is returned, an error object will provide further detail
+
+
+```json
+{
+    "Error": {}
+}
+```
+
+
+In the case where the error is an incorrectly defined lookup value (e.g. suburb or postcode), a list a valid alternatives are provided in the **ValidValues** property
+
+
 
 
