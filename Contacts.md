@@ -38,7 +38,7 @@ Endpoint  | Verb | Paging | Description
 		"hash": "",
 		"updatedOn": "",
 		"updatedBy": ""
-	}
+	},
 	"hash": "",
 	"version": "",
 	"updatedOn": "",
