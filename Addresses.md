@@ -18,12 +18,11 @@ Endpoint  | Verb | Paging | Description
 #### Request Object
 ```json
 {
-  "streetAddress": "",
-  "additionalDetails": "",
+  "fromRF": "",
   "locality": "",
-  "stateOrProvince": "",
   "postalCode": "",
-  "country": "",
+  "lat": 0,
+  "lng": 0
 }
 ```
 
