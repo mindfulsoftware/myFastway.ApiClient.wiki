@@ -13,7 +13,7 @@ Endpoint  | Verb | Paging | Description
 
 ```json
 {
-    "customPackageTypeId": 0,
+    "myItemId": 0,
     "code": "",
     "name": "",
     "description": "",
