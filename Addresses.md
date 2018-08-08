@@ -46,7 +46,18 @@ Endpoint  | Verb | Paging | Description
   "country": "AU"
 }
 ```
-
+or if you know the exact latitude and longitude of the address:
+```json
+{
+  "streetAddress": "73 Katoomba Street",
+  "additionalDetails": "",
+  "locality": "Katoomba",
+  "stateOrProvince": "NSW",
+  "postalCode": "2780",
+  "country": "AU",
+  "lat": -33.7140419,
+  "lng": 150.3107353
+}
 ### localities
 
 #### /api/addresses/localities
