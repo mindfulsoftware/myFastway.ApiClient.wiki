@@ -42,6 +42,20 @@ Endpoint  | Verb | Paging | Description
 
 ### validate
 ### localities
+
+#### /api/addresses/localities
+```json
+{
+    "data": [
+        "AARONS PASS",
+        "ABBA RIVER",
+        "ABBEY",
+        "ABBEYARD",
+        "ABBEYWOOD"
+    ]
+}
+```
+
 #### /api/addresses/localities/{locality}/postalcodes
 ##### Response Object
 ```json
