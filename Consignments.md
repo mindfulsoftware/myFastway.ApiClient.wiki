@@ -64,7 +64,7 @@ Endpoint  | Verb | Paging | Description
 ``` json
 {
 	"To" : {
-		"ContactCode" : 0
+		"ContactId" : 0
 	},
 	"Items" : [
 		{
@@ -95,7 +95,7 @@ Endpoint  | Verb | Paging | Description
 ```json
 {
 	"To" : {
-		"ContactCode" : 0
+		"ContactId" : 0
 	},
 	"Items" : [
 		{
