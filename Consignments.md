@@ -2,13 +2,13 @@
 
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
-/api/consignments/ | GET|Y| returns all consignments
+/api/consignments | GET|Y| returns all consignments
 /api/consignments/{id} | GET|| returns consignment for a given Id
 /api/consignments/{id}/labels | GET|| returns all labels for a given consignment
 /api/consignments/{id}/labels/{label} | GET|| returns a label for a given consignment
 /api/consignments/{id}/pending | GET|| returns pending consignments
 /api/consignments/quote | POST|| returns quote
-/api/consignments/ | POST|| create new consignments
+/api/consignments | POST|| create new consignments
 /api/consignments/{id}/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
 
 ## Request Objects
