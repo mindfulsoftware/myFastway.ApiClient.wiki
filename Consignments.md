@@ -1,7 +1,7 @@
 ## Endpoints
-### Quote
 ### Labels
 ### Pending
+### Quote
 ### Undelete
 
 ## Request Objects
