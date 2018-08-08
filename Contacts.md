@@ -1,7 +1,7 @@
 ## Endpoints
 
 Endpoint  | Verb | Paging | Description
---------- |--------|:------:|------------
+:-------- |--------|:------:|------------
 /api/contacts/ | GET|Y| returns all contacts
 /api/contacts/{contactId} | GET|| returns contact for a given Id
 /api/contacts/search/{term} | GET|Y| searches contacts for a given term
