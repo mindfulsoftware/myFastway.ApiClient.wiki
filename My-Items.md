@@ -3,10 +3,10 @@
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/my-items/ | GET|Y| returns all items
-/api/my-items/{my-itemId} | GET|| returns items for a given Id
+/api/my-items/{id} | GET|| returns items for a given Id
 /api/my-items/ | POST|| create new items
 /api/my-items/ | PUT|| updates existing items
-/api/my-items/{my-itemId} | DELETE|| deletes an item for a given Id
+/api/my-items/{id} | DELETE|| deletes an item for a given Id
 
 
 ## My-Item Object
