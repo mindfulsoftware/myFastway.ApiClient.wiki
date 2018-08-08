@@ -115,3 +115,6 @@ Endpoint  | Verb | Paging | Description
 	"ExternalRef2" : ""
 }
 ```
+### Quote
+#### Request Object
+The quote end point accepts a consignment object in one of the shapes provided above.
