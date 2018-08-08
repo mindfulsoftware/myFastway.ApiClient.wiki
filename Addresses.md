@@ -58,6 +58,8 @@ or if you know the exact latitude and longitude of the address:
   "lat": -33.7140419,
   "lng": 150.3107353
 }
+```
+
 ### localities
 
 #### /api/addresses/localities
