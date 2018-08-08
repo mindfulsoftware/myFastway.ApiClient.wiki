@@ -60,7 +60,7 @@ or if you know the exact latitude and longitude of the address:
 }
 ```
 #### Response Object
-HTTP Response code will be 200 if the address is valid, with an empty body. If multiple matches of this address occur, the response will be similar to:
+HTTP response code will be 200 if the address is valid, with an empty body. If multiple matches of this address occur, the HTTP response code will be 400 with a body similar to:
 ```json
 {
   "errors": [
@@ -68,14 +68,14 @@ HTTP Response code will be 200 if the address is valid, with an empty body. If m
       "code": "GEO_ADDR_VAL",
       "message": "Address validation failed, multiple matches found (address supplied: 1 Clarence St, Sydney NSW 2000, AU)",
       "suggestedValues": [
-        "10 Clarence St, Sydney NSW 2000, AU)",
-        "11 Clarence St, Sydney NSW 2000, AU)"
+        "10 Clarence St, Sydney NSW 2000, AU",
+        "11 Clarence St, Sydney NSW 2000, AU"
       ]
     }
   ]
 }
 ```
-If no matches of this address occur, the response will be similar to:
+If no matches of this address occur, the HTTP response code will be 400 with a body similar to:
 ```json
 {
   "errors": [
@@ -86,7 +86,44 @@ If no matches of this address occur, the response will be similar to:
   ]
 }
 ```
-
+If we can't find the locality but can find the post code, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "PSC_PC_NF",
+      "message": "Suburb with name 'Saint Ives' cannot be found",
+      "suggestedValues": [
+        "ST IVES",
+        "ST IVES CHASE"
+      ]
+    }
+  ]
+}
+```
+If we can't find the post code but can find the locality, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "PSC_PC_NF",
+      "message": "Post code with value '9999' cannot be found",
+      "suggestedValues": [
+        "2075",
+      ]
+    }
+  ]
+}
+```
+If neither the locality or post code can be found, the HTTP response code will be 400 with a body similar to:
+{
+  "errors": [
+    { 
+      "code": "PSC_PC_NF",
+      "message": "Cannot find suburb 'Somewhere' at post code '9999'",
+    }
+  ]
+}
 ### localities
 
 #### /api/addresses/localities
