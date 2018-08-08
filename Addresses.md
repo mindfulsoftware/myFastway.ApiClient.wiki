@@ -38,12 +38,12 @@ Endpoint  | Verb | Paging | Description
 #### Request Object
 ```json
 {
-	"StreetAddress": "73 Katoomba Street",
-	"AdditionalDetails": "",
-	"Locality": "Katoomba",
-	"StateOrProvince": "NSW",
-	"PostalCode": "2780",
-	"Country": "AU"
+  "streetAddress": "73 Katoomba Street",
+  "additionalDetails": "",
+  "locality": "Katoomba",
+  "stateOrProvince": "NSW",
+  "postalCode": "2780",
+  "country": "AU"
 }
 ```
 
