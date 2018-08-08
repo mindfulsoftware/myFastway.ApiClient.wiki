@@ -40,7 +40,6 @@ Endpoint  | Verb | Paging | Description
 			"Quantity" : 0,
 			"Reference" : "",
 			"PackageType" : "P",
-			"MyItemCode" : 0,
 			"WeightDead" : 0,
 			"Length" : 0,
 			"Width" : 0,
@@ -70,7 +69,6 @@ Endpoint  | Verb | Paging | Description
 		{
 			"Quantity" : 0,
 			"PackageType" : "P",
-			"MyItemCode" : 0,
 			"WeightDead" : 0,
 			"Length" : 0,
 			"Width" : 0,
@@ -99,10 +97,10 @@ Endpoint  | Verb | Paging | Description
 	},
 	"Items" : [
 		{
+			"myItemId" : 0,
 			"Quantity" : 0,
 			"Reference" : "",
-			"PackageType" : "P",
-			"MyItemCode" : 0
+			"PackageType" : "P"
 		},
 		{
 			"Quantity" : 0,
