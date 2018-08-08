@@ -42,3 +42,31 @@ Endpoint  | Verb | Paging | Description
 
 ### validate
 ### localities
+#### /api/addresses/localities/{locality}/postalcodes
+##### Response Object
+```json
+{
+    "data": [
+        "2000",
+        "2001"
+    ]
+}
+```
+
+#### /api/addresses/postalcodes/{postalcode}/localities
+##### Response Object
+```json
+{
+    "data": [
+        "SYDNEY SOUTH",
+        "THE ROCKS",
+        "DAWES POINT",
+        "MILLERS POINT",
+        "BARANGAROO",
+        "HAYMARKET",
+        "SYDNEY",
+        "PARLIAMENT HOUSE"
+    ]
+}
+```
+
