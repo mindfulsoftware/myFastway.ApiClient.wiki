@@ -121,7 +121,7 @@ If neither the locality or post code can be found, the HTTP response code will b
   "errors": [
     { 
       "code": "PSC_PC_NF",
-      "message": "Cannot find suburb 'Somewhere' at post code '9999'",
+      "message": "Cannot find suburb 'Somewhere' at post code '9999'"
     }
   ]
 }
