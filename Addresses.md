@@ -35,6 +35,17 @@ Endpoint  | Verb | Paging | Description
 
 
 ### validate
+#### Request Object
+```json
+{
+	"StreetAddress": "73 Katoomba Street",
+	"AdditionalDetails": "",
+	"Locality": "Katoomba",
+	"StateOrProvince": "NSW",
+	"PostalCode": "2780",
+	"Country": "AU"
+}
+
 ### localities
 
 #### /api/addresses/localities
