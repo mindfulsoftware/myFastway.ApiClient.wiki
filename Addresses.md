@@ -116,6 +116,7 @@ If we can't find the post code but can find the locality, the HTTP response code
 }
 ```
 If neither the locality or post code can be found, the HTTP response code will be 400 with a body similar to:
+```json
 {
   "errors": [
     { 
@@ -124,6 +125,7 @@ If neither the locality or post code can be found, the HTTP response code will b
     }
   ]
 }
+```
 ### localities
 
 #### /api/addresses/localities
