@@ -45,6 +45,7 @@ Endpoint  | Verb | Paging | Description
 	"PostalCode": "2780",
 	"Country": "AU"
 }
+```
 
 ### localities
 
