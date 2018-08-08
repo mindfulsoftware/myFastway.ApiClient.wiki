@@ -9,8 +9,13 @@ The following Endpoints are available within the myFastway API:
 
 Endpoint  | GET | POST | PUT | DELETE | Other 
 --------- | :---:| :---:| :---:| :---: | :---
-[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Addresses) | X | X | X | X | serviced-by, validate, localities
+[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Addresses) |  |  |  |  | localities, serviced-by, validate
+[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Consignments) | X | X || X | labels, pending,quote, undelete
 [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) | X | X | X | X | search
+[My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/My-Items) | X | X | X | X | 
+
+
+
 
 
 ## Paging
@@ -30,6 +35,7 @@ Status Code| Friendly Description |
 400 BadRequest | Somethings going wrong, we will typically return an Error object with more detail
 401 Unauthorized | You do not have a token, or your token has expired
 403 Forbidden | We know who you are, your're just not allow to perform this operation
+404 Not Found | The endpoint you're looking for doesn't exist
 500 Internal Server Error | We are having a bad day
 
 
