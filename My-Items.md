@@ -1,1 +1,26 @@
-asdf
+## Endpoints
+
+Endpoint  | Verb | Paging | Description
+:-------- |--------|:------:|------------
+/api/my-items/ | GET|Y| returns all items
+/api/my-items/{my-itemId} | GET|| returns items for a given Id
+/api/my-items/ | POST|| create new items
+/api/my-items/ | PUT|| updates existing items
+/api/my-items/{my-itemId} | DELETE|| deletes an item for a given Id
+
+
+## My-Item Object
+
+```json
+{
+    "customPackageTypeId": 0,
+    "code": "",
+    "name": "",
+    "description": "",
+    "weightDead": 0,
+    "length": 0,
+    "width": 0,
+    "height": 0,
+    "weightCubic": 0.1
+}
+```
