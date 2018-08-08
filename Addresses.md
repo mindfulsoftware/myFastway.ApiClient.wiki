@@ -59,6 +59,22 @@ or if you know the exact latitude and longitude of the address:
   "lng": 150.3107353
 }
 ```
+#### Response Object
+HTTP Response code will be 200 if the address is valid, with an empty body. If multiple matches of this address occur, the response will be similar to:
+```json
+{
+  "errors": [
+    { 
+      code: "GEO_ADDR_VAL",
+      message: "Address validation failed, multiple matches found (address supplied: 1 Clarence St, Sydney NSW 2000, AU)",
+      suggestedValues: [
+        "10 Clarence St, Sydney NSW 2000, AU)",
+        "11 Clarence St, Sydney NSW 2000, AU)"
+      ]
+    }
+  ]
+}
+```
 
 ### localities
 
