@@ -119,3 +119,7 @@ Endpoint  | Verb | Paging | Description
 ### Quote
 #### Request Object
 The quote end point accepts a consignment object in one of the shapes provided above.
+#### Response Object
+```json
+
+```
