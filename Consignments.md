@@ -41,6 +41,7 @@ Endpoint  | Verb | Paging | Description
 			"Reference" : "",
 			"PackageType" : "P",
 			"WeightDead" : 0,
+			"WeightCubic" : 0,
 			"Length" : 0,
 			"Width" : 0,
 			"Height" : 0
