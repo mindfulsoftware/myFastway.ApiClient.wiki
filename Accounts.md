@@ -8,7 +8,8 @@ Endpoint  | Verb | Paging | Description
 /api/accounts/pending/balance | GET|| returns the pending balance
 
 
-## Account Object
+## Response Objects
+### Account
 ```json
 {
   "data": [
@@ -17,12 +18,30 @@ Endpoint  | Verb | Paging | Description
       "conId": 0,
       "label": "",
       "transDate": "2018-01-01T07:00:00.0000",
-      "debit": 0.0000,
+      "debit": 0.000000,
       "credit": null,
-      "tax": 0,
-      "balance": 0.0000,
+      "tax": 0.000000,
+      "balance": 0.000000,
       "description": "",
       "reference": ""
     }]
+}
+```
+
+### Available Balance
+```json
+{
+  "data": {
+    "available": 0.000000
+  }
+}
+```
+
+### Pending Balance
+```json
+{
+  "data": {
+    "pending": 0.000000
+  }
 }
 ```
