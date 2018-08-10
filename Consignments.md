@@ -157,3 +157,20 @@ The consign end point accepts a consignment object in one of the shapes provided
   }
 }
 ```
+
+### Deleted Reasons
+#### Response Object
+```json
+{
+  "data": [
+    {
+      "id": 3,
+      "description": "Created in Error"
+    },
+    {
+      "id": 4,
+      "description": "Duplicate"
+    }
+  ]
+}
+```
