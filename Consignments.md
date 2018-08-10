@@ -9,6 +9,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/{id}/pending | GET|| returns pending consignments
 /api/consignments/quote | POST|| returns quote
 /api/consignments | POST|| create new consignments
+/api/consignments/deleted-reasons | GET|| gets the deleted reason id's
 /api/consignments/{id}/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
 
 ## Request Objects
