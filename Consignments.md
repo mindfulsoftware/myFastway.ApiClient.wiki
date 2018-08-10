@@ -146,3 +146,14 @@ The quote end point accepts a consignment object in one of the shapes provided a
   }
 }
 ```
+### Consign
+#### Request Object
+The consign end point accepts a consignment object in one of the shapes provided above.
+#### Response Object
+```json
+{
+  "data": {
+    "consignmentId": 21303
+  }
+}
+```
