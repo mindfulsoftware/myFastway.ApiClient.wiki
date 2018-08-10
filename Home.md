@@ -9,8 +9,9 @@ The following Endpoints are available within the myFastway API:
 
 Endpoint  | GET | POST | PUT | DELETE | Other 
 --------- | :---:| :---:| :---:| :---: | :---
+[Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Accounts) | X |  |  |  | available, pending, balances
 [Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Addresses) | X |  |  |  | localities, serviced-by, validate
-[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Consignments) | X | X || X | labels, pending,quote, undelete
+[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
 [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) | X | X | X | X | search
 [My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/My-Items) | X | X | X | X | 
 
