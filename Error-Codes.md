@@ -13,30 +13,32 @@ PSC | Price Service Calculator
 REC | Record (data)
 VAL | Validation
 
-FIN_CR_LOW
-FIN_CR_LMT
-FIN_CR_STOP
-FIN_DR_AMT
-FIN_DR_SUR
-
-PRI_LST_NF
-PRI_ZNE_NF
-PRI_ZNE_NF_PKG
-PRI_ZNE_NF_SAT
-PRI_WGT_RNG
-PRI_WGT_MX_KG
-PRI_WGT_MX_CM
-
-REC_NF
-REC_STALE
-REC_EXISTS
-REC_MX
-
-VAL_REQ
-VAL_RANGE
-VAL_INVALID
-VAL_MAX_LEN
-VAL_EMAIL
+## Error Codes
+Code Prefix | Description
+:-----|:-----
+CON_PKG | Package type invalid
+CON_SAT | Invalid Satchel Size
+FIN_CR_LOW | Insufficient funds to complete transaction
+FIN_CR_LMT | Insufficient credit to complete transaction
+FIN_CR_STOP | Stop Credit Flag enabled
+FIN_DR_AMT |
+FIN_DR_SUR |
+PRI_LST_NF | Price list not found
+PRI_ZNE_NF | Price Zone not found
+PRI_ZNE_NF_PKG | Pricing for given Package and Zone not found
+PRI_ZNE_NF_SAT | Pricing for given Satchel and Zone not found
+PRI_WGT_RNG | Price not found for Package weight range
+PRI_WGT_MX_KG | Maximum dead weight exceeded
+PRI_WGT_MX_CM | Maximum cubic weigh exceeded
+REC_NF | Record not found
+REC_STALE | Record has been updated by another used
+REC_EXISTS | Records Exists
+REC_MX | 
+VAL_REQ | required Value Missing
+VAL_RANGE | Supplied value out of range
+VAL_INVALID | Supplied value invalid
+VAL_MAX_LEN | Maxmium length exceeded
+VAL_EMAIL | Supplied value in not a valid email address
 
 GEO_POLY_ORD
 GEO_ADDR_VAL
@@ -48,8 +50,6 @@ PSC_PC_NF
 PSC_LOC_NF
 PSC_LOC_MIS
 
-GEN_ERROR
 
-CON_PKG
-CON_SAT
+
 
