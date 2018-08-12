@@ -30,7 +30,7 @@ Where indicated, endpoints returning collections implement paging.  By default, 
 The following status codes are in use:
 
 Status Code| Friendly Description |
---------- | :-----------------------
+:--------- | :-----------------------
 200 OK | Operation worked as expected
 201 Created | The object was successfully created
 400 BadRequest | Somethings going wrong, we will typically return an Error object with more detail
