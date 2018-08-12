@@ -32,10 +32,10 @@ The following status codes are in use:
 Status Code| Friendly Description |
 :--------- | :-----------------------
 200 OK | Operation worked as expected
-201 Created | The object was successfully created
-400 BadRequest | Somethings going wrong, we will typically return an Error object with more detail
+201 Created | The object was created successfully
+400 BadRequest | Somethings gone wrong, we will typically return an Error object with more detail
 401 Unauthorized | You do not have a token, or your token has expired
-403 Forbidden | We know who you are, your're just not allow to perform this operation
+403 Forbidden | We know who you are (token is valid), your're just not allow to perform this operation
 404 Not Found | The endpoint you're looking for doesn't exist
 500 Internal Server Error | We are having a bad day
 
