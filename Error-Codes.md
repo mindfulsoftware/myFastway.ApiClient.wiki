@@ -44,7 +44,7 @@ REC_NF | Record not found
 REC_STALE | Record has been updated by another used
 REC_EXISTS | Records Exists
 REC_MX | 
-VAL_REQ | required Value Missing
+VAL_REQ | Required Value Missing
 VAL_RANGE | Supplied value out of range
 VAL_INVALID | Supplied value invalid
 VAL_MAX_LEN | Maxmium length exceeded
