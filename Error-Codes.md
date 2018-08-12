@@ -25,7 +25,7 @@ FIN_CR_LMT | Insufficient credit to complete transaction
 FIN_CR_STOP | Stop Credit Flag enabled
 FIN_DR_AMT |
 FIN_DR_SUR |
-GEO_POLY_ORD | The polygon supplied has point in a clockwise order
+GEO_POLY_ORD | The polygon supplied has points in a clockwise order
 GEO_ADDR_VAL | Unable to validate address with the points provided
 GEO_ADDR_MANY |
 PRI_LST_NF | Price list not found
