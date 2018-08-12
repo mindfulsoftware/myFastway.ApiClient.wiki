@@ -34,7 +34,7 @@ PRI_ZNE_NF_PKG | Pricing for given Package and Zone not found
 PRI_ZNE_NF_SAT | Pricing for given Satchel and Zone not found
 PRI_WGT_RNG | Price not found for Package weight range
 PRI_WGT_MX_KG | Maximum dead weight exceeded
-PRI_WGT_MX_CM | Maximum cubic weigh exceeded
+PRI_WGT_MX_CM | Maximum cubic weight exceeded
 PSC_NF | Service not found for given locality and postal code
 PSC_ONF |Service not found for given locality and postal code (on forward)
 PSC_PC_NF | Postcode not found
