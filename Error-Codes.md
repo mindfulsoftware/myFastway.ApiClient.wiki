@@ -36,7 +36,7 @@ PRI_WGT_RNG | Price not found for Package weight range
 PRI_WGT_MX_KG | Maximum dead weight exceeded
 PRI_WGT_MX_CM | Maximum cubic weigh exceeded
 PSC_NF | Service not found for given locality and postal code
-PSC_ONF |Service not found for given locality and postal code (On Forward)
+PSC_ONF |Service not found for given locality and postal code (on forward)
 PSC_PC_NF | Postcode not found
 PSC_LOC_NF | Locality not found
 PSC_LOC_MIS | Locality Mismatch detected
