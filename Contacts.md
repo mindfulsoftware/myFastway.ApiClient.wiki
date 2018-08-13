@@ -15,7 +15,6 @@ Endpoint  | Verb | Paging | Description
 ```json
 {
 	"contactId": 0,
-	"addressId": 0,
 	"code": "",
 	"businessName": "",
 	"displayName": "",
