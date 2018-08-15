@@ -15,6 +15,7 @@ Endpoint  | GET | POST | PUT | DELETE | Other
 [Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
 [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) | X | X | X | X | search
 [My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/My-Items) | X | X | X | X | 
+[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Utils)||||| calc-cubic
 
 
 ## Paging
