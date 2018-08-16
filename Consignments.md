@@ -119,6 +119,123 @@ Endpoint  | Verb | Paging | Description
   "ExternalRef2": ""
 }
 ```
+### Get By Id
+#### Response Object
+```json
+{
+  "data": {
+    "services": [{
+        "conId": 21320,
+        "serviceItemId": 0,
+        "serviceDescription": "Earthquake surcharge",
+        "price": 0.516600,
+        "tax": 0.051660,
+        "total": 0.568260
+      }, {
+        "conId": 21320,
+        "serviceItemId": 0,
+        "serviceDescription": "Fuel surcharge",
+        "price": 1.722000,
+        "tax": 0.172200,
+        "total": 1.894200
+      }
+    ],
+    "conId": 21320,
+    "price": 19.458600,
+    "tax": 1.945860,
+    "total": 21.404460,
+    "from": {
+      "contactId": 0,
+      "code": "9015",
+      "businessName": "3MONKEEZ",
+      "contactName": "Andrew Sender",
+      "phoneNumber": "0400 123 4",
+      "email": "mark.a.messner@gmail.com",
+      "instructions": "",
+      "address": {
+        "lat": 0.0,
+        "lng": 0.0,
+        "addressId": 0,
+        "streetAddress": "102 George St",
+        "additionalDetails": "",
+        "locality": "The Rocks",
+        "stateOrProvince": "NSW",
+        "postalCode": "2000",
+        "country": "AU",
+        "userCreated": false,
+        "hash": "nhlvcEowP23QUc8q4NVnkQ=="
+      }
+    },
+    "to": {
+      "contactId": 0,
+      "code": "",
+      "businessName": "Tony's Tools",
+      "contactName": "Tony Receiver",
+      "phoneNumber": "0400 123 456",
+      "email": "tony@tonystools.com.au",
+      "instructions": "",
+      "address": {
+        "lat": 0.0,
+        "lng": 0.0,
+        "addressId": 0,
+        "streetAddress": "73 Katoomba St",
+        "additionalDetails": "",
+        "locality": "Katoomba",
+        "stateOrProvince": "NSW",
+        "postalCode": "2780",
+        "country": "AU",
+        "userCreated": false,
+        "hash": "YCVgFVu334pTMOdlsvJ7Bw=="
+      }
+    },
+    "items": [{
+        "conItemId": 1,
+        "label": "XY0000025879",
+        "price": 9.770000,
+        "tax": 0.977000,
+        "total": 10.747000,
+        "services": [],
+        "quantity": 1,
+        "reference": "Parcel",
+        "packageTypeId": 0,
+        "packageType": "P",
+        "myItemId": null,
+        "myItemCode": null,
+        "satchelSize": "",
+        "weightDead": 5.00,
+        "weightCubic": 0.0,
+        "length": 25.00,
+        "width": 10.00,
+        "height": 10.00
+      }, {
+        "conItemId": 2,
+        "label": "XZ0000002511",
+        "price": 7.450000,
+        "tax": 0.745000,
+        "total": 8.195000,
+        "services": [],
+        "quantity": 1,
+        "reference": "Satchel",
+        "packageTypeId": 0,
+        "packageType": "S",
+        "myItemId": null,
+        "myItemCode": null,
+        "satchelSize": "A4",
+        "weightDead": 0.00,
+        "weightCubic": 0.0,
+        "length": 0.00,
+        "width": 0.00,
+        "height": 0.00
+      }
+    ],
+    "instructionsPublic": "dsi",
+    "instructionsPrivate": "",
+    "externalRef1": "",
+    "externalRef2": ""
+  }
+}
+```
+
 ### Quote
 #### Request Object
 The quote end point accepts a consignment object in one of the shapes provided above.
