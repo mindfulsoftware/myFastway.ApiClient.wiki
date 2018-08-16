@@ -9,8 +9,8 @@ Endpoint  | Verb | Paging | Description
 /api/my-items/{id} | DELETE|| deletes an item for a given Id
 
 
-## My-Item Object
-
+### My-Item Object
+#### Response Object
 ```json
 {
     "myItemId": 0,
