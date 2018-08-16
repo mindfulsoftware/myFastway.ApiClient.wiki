@@ -94,27 +94,29 @@ Endpoint  | Verb | Paging | Description
 
 ```json
 {
-	"To" : {
-		"ContactId" : 0
-	},
-	"Items" : [
-		{
-			"myItemId" : 0,
-			"Quantity" : 0,
-			"Reference" : "",
-			"PackageType" : "P"
-		},
-		{
-			"Quantity" : 0,
-			"Reference" : "",
-			"PackageType" : "S",
-			"SatchelSize" : "A4"
-		}
-	],
-	"InstructionsPublic" : "",
-	"InstructionsPrivate" : "",
-	"ExternalRef1" : "",
-	"ExternalRef2" : ""
+  "To": {
+    "ContactId": 0
+  },
+  "Items": [
+    {
+      "Quantity": 0,
+      "PackageType": "P",
+      "WeightDead": 0,
+      "Length": 0,
+      "Width": 0,
+      "Height": 0
+    },
+    {
+      "Quantity": 0,
+      "Reference": "",
+      "PackageType": "S",
+      "SatchelSize": "A4"
+    }
+  ],
+  "InstructionsPublic": "",
+  "InstructionsPrivate": "",
+  "ExternalRef1": "",
+  "ExternalRef2": ""
 }
 ```
 ### Quote
