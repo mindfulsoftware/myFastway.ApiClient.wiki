@@ -23,7 +23,6 @@ Endpoint  | Verb | Paging | Description
 	"email": "",
 	"instructions": "",
 	"address": {
-		"addressId": 0,		
 		"streetAddress": "",
 		"additionalDetails": "",
 		"locality": "",
@@ -32,16 +31,8 @@ Endpoint  | Verb | Paging | Description
 		"country": "",
 		"placeId": "",
 		"lat": 0,
-		"lng": 0,
-		"userCreated": false,
-		"hash": "",
-		"updatedOn": "",
-		"updatedBy": ""
-	},
-	"hash": "",
-	"version": "",
-	"updatedOn": "",
-	"updatedBy": ""
+		"lng": 0
+	}
 }
 ```
 
