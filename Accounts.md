@@ -8,8 +8,8 @@ Endpoint  | Verb | Paging | Description
 /api/accounts/pending/balance | GET|| returns the pending balance
 
 
-## Response Objects
-### Account
+## Objects
+### Account Response
 ```json
 {
   "data": [
@@ -28,7 +28,7 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-### Available Balance
+### Available Balance Response
 ```json
 {
   "data": {
@@ -37,7 +37,7 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-### Pending Balance
+### Pending Balance Response
 ```json
 {
   "data": {
