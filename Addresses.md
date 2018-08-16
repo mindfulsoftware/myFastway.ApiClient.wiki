@@ -8,8 +8,9 @@ Endpoint  | Verb | Paging | Description
 /api/addresses/serviced-by | POST|| returns Franchise and Courier information for a given address
 /api/addresses/validate | POST|| validates and geocodes a given address
 
-### serviced-by
-#### Request Object
+
+### Serviced-By
+#### Request 
 ```json
 {
   "fromRF": "",
@@ -20,7 +21,7 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-#### Response Object
+#### Response
 ```json
 {
   "Deeded": true,
@@ -31,11 +32,8 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-
-
-
-### validate
-#### Request Object
+### Validate
+#### Request
 ```json
 {
   "streetAddress": "73 Katoomba Street",
@@ -59,7 +57,7 @@ or if you know the exact latitude and longitude of the address:
   "lng": 150.3107353
 }
 ```
-#### Response Object
+#### Response
 HTTP response code will be 200 if the address is valid, with an empty body. If multiple matches of this address occur, the HTTP response code will be 400 with a body similar to:
 ```json
 {
@@ -127,8 +125,8 @@ If neither the locality or post code can be found, the HTTP response code will b
 }
 ```
 ### localities
-
 #### /api/addresses/localities
+##### Response
 ```json
 {
     "data": [
@@ -142,7 +140,7 @@ If neither the locality or post code can be found, the HTTP response code will b
 ```
 
 #### /api/addresses/localities/{locality}/postalcodes
-##### Response Object
+##### Response
 ```json
 {
     "data": [
@@ -153,7 +151,7 @@ If neither the locality or post code can be found, the HTTP response code will b
 ```
 
 #### /api/addresses/postalcodes/{postalcode}/localities
-##### Response Object
+##### Response
 ```json
 {
     "data": [
