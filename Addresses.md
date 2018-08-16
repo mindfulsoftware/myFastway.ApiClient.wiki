@@ -9,6 +9,50 @@ Endpoint  | Verb | Paging | Description
 /api/addresses/validate | POST|| validates and geocodes a given address
 
 
+### localities
+#### /api/addresses/localities
+##### Response
+```json
+{
+    "data": [
+        "AARONS PASS",
+        "ABBA RIVER",
+        "ABBEY",
+        "ABBEYARD",
+        "ABBEYWOOD"
+    ]
+}
+```
+
+#### /api/addresses/localities/{locality}/postalcodes
+##### Response
+```json
+{
+    "data": [
+        "2000",
+        "2001"
+    ]
+}
+```
+
+#### /api/addresses/postalcodes/{postalcode}/localities
+##### Response
+```json
+{
+    "data": [
+        "SYDNEY SOUTH",
+        "THE ROCKS",
+        "DAWES POINT",
+        "MILLERS POINT",
+        "BARANGAROO",
+        "HAYMARKET",
+        "SYDNEY",
+        "PARLIAMENT HOUSE"
+    ]
+}
+```
+
+
 ### Serviced-By
 #### Request 
 ```json
@@ -122,48 +166,6 @@ If neither the locality or post code can be found, the HTTP response code will b
       "message": "Cannot find suburb 'Somewhere' at post code '9999'"
     }
   ]
-}
-```
-### localities
-#### /api/addresses/localities
-##### Response
-```json
-{
-    "data": [
-        "AARONS PASS",
-        "ABBA RIVER",
-        "ABBEY",
-        "ABBEYARD",
-        "ABBEYWOOD"
-    ]
-}
-```
-
-#### /api/addresses/localities/{locality}/postalcodes
-##### Response
-```json
-{
-    "data": [
-        "2000",
-        "2001"
-    ]
-}
-```
-
-#### /api/addresses/postalcodes/{postalcode}/localities
-##### Response
-```json
-{
-    "data": [
-        "SYDNEY SOUTH",
-        "THE ROCKS",
-        "DAWES POINT",
-        "MILLERS POINT",
-        "BARANGAROO",
-        "HAYMARKET",
-        "SYDNEY",
-        "PARLIAMENT HOUSE"
-    ]
 }
 ```
 
