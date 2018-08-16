@@ -36,6 +36,9 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
+**Instructions** - The default Special Instructions that will automatically be populated on a consignment for this contact
+
+
 ### Contact Response
 
 ```json
