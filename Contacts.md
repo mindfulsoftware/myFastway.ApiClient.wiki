@@ -11,7 +11,7 @@ Endpoint  | Verb | Paging | Description
 
 
 ## Objects
-### Response
+### Contact Response
 
 ```json
 {
