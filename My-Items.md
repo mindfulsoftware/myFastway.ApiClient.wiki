@@ -10,7 +10,7 @@ Endpoint  | Verb | Paging | Description
 
 
 ## Objects
-### Response
+### My-Item Response
 ```json
 {
     "myItemId": 0,
