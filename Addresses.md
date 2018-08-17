@@ -102,7 +102,29 @@ or if you know the exact latitude and longitude of the address:
 }
 ```
 #### Response
-HTTP response code will be 200 if the address is valid, with an empty body. If multiple matches of this address occur, the HTTP response code will be 400 with a body similar to:
+
+```json
+{
+  "data": {
+    "addressId": 0,
+    "streetAddress": "",
+    "additionalDetails": "",
+    "locality": "",
+    "stateOrProvince": "",
+    "postalCode": "",
+    "country": "",
+    "userCreated": false,
+    "placeId": "",
+    "lat": 0.000000,
+    "lng": 0.000000,
+    "hash": "",
+    "updatedOn": "2018-08-17T15:40:10.2152519+10:00",
+    "updatedBy": ""
+  }
+}
+```
+
+If multiple matches of this address occur, the HTTP response code will be 400 with a body similar to:
 ```json
 {
   "errors": [
