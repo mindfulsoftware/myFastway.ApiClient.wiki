@@ -39,6 +39,8 @@ Endpoint  | Verb | Paging | Description
 
 **Instructions** - The default Special Instructions that will automatically be populated on a consignment for this contact
 
+**version** - (read only) This stamp is used to determine whether the object has been updated by another user.  This field is require for updates (PUT)
+
 
 ### Contact Response
 
@@ -74,3 +76,9 @@ Endpoint  | Verb | Paging | Description
 	"updatedBy": ""
 }
 ```
+
+**hash** (read only) This is hash of the contact and address object
+
+**address.userCreated** (read only) This indicates the lat, lng have be user provided
+
+**address.hash** (read only) This is hash of the address object
