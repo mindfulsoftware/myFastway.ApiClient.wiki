@@ -43,6 +43,7 @@ Status Code| Friendly Description |
 401 Unauthorized | You do not have a token, or your token has expired
 403 Forbidden | We know who you are (token is valid), your're just not allow to perform this operation
 404 Not Found | The endpoint you're looking for doesn't exist
+405 Method Not Allowed | The Endpoint and/or verb has not been implemented
 500 Internal Server Error | We are having a bad day
 
 
