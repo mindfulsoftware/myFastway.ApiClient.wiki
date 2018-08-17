@@ -10,7 +10,21 @@ Endpoint  | Verb | Paging | Description
 
 
 ## Objects
-### My-Item
+### My-Item Request
+```json
+{
+    "code": "",
+    "name": "",
+    "description": "",
+    "weightDead": 0,
+    "length": 0,
+    "width": 0,
+    "height": 0,
+    "weightCubic": 0.1
+}
+```
+
+### My-Item Response
 ```json
 {
     "myItemId": 0,
