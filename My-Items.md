@@ -15,7 +15,6 @@ Endpoint  | Verb | Paging | Description
 {
     "code": "",
     "name": "",
-    "description": "",
     "weightDead": 0,
     "length": 0,
     "width": 0,
@@ -37,5 +36,6 @@ Endpoint  | Verb | Paging | Description
     "weightCubic": 0.1
 }
 ```
+**description** - (read only) A description derived from the weight and dimensions provided
 
-**weightCubic** - The calculated cubic weight of the package from  the length, width and height dimensions 
+**weightCubic** - (read only) The calculated cubic weight of the package from  the length, width and height dimensions 
