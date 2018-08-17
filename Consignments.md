@@ -14,7 +14,7 @@ Endpoint  | Verb | Paging | Description
 
 ## Objects
 ### New To Contact Request
-This request will create a consignment using the Contact information provided. This contact will be saved to your address book if 'Automatically save new contacts to address book' has been selected under Options | Consignments (website)
+This request will create a consignment using the Contact information provided. This contact will be saved to your address book if _"Automatically save new contacts to address book"_ has been selected under Options | Consignments (website)
 
 ```json
 {
