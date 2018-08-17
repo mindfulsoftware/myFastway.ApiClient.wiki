@@ -17,12 +17,19 @@ Endpoint  | GET | POST | PUT | DELETE | Other
 [My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/My-Items) | X | X | X | X | 
 [Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Utils)||||| calc-cubic
 
+## Endpoint Versioning
+The api supports the following versioning methods
+
+* via the query string  e.g. /api/contacts<b>?api-version=1.0</b>
+* Header versioning e.g. adding **api-version: 1.0** to the request header
+
+Where a version is not supplied, the endpoint will be assumed to be version 1.0
+
 
 ## Paging
 Where indicated, endpoints returning collections implement paging.  By default, the endpoint will return the first 1000 rows of a collection.  To return subsequent rows, zero index based **pageNumber** query param should be appended to the url.  e.g. to return the second page of Contacts the url should be
 
 /api/contacts<b>?pageNumber=1</b>
-
 
 
 ## Response return statuses
