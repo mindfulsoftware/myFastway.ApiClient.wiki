@@ -71,6 +71,7 @@ This request will use a previously saved contact using the **ContactId** provide
 	"Items" : [
 		{
 			"Quantity" : 0,
+			"Reference" : "",
 			"PackageType" : "P",
 			"WeightDead" : 0,
 			"Length" : 0,
@@ -91,8 +92,8 @@ This request will use a previously saved contact using the **ContactId** provide
 }
 ```
 
-### My Item
-
+### Known My-Item
+A previously saved 'My Item' maybe been used by providing a **myItemId**
 ```json
 {
   "To": {
@@ -100,18 +101,9 @@ This request will use a previously saved contact using the **ContactId** provide
   },
   "Items": [
     {
+      "myItemId": 0,
       "Quantity": 0,
-      "PackageType": "P",
-      "WeightDead": 0,
-      "Length": 0,
-      "Width": 0,
-      "Height": 0
-    },
-    {
-      "Quantity": 0,
-      "Reference": "",
-      "PackageType": "S",
-      "SatchelSize": "A4"
+      "Reference": ""
     }
   ],
   "InstructionsPublic": "",
@@ -120,6 +112,7 @@ This request will use a previously saved contact using the **ContactId** provide
   "ExternalRef2": ""
 }
 ```
+## Response Objects
 ### Get By Id
 #### Response Object
 ```json
@@ -229,7 +222,7 @@ This request will use a previously saved contact using the **ContactId** provide
         "height": 0.00
       }
     ],
-    "instructionsPublic": "dsi",
+    "instructionsPublic": "",
     "instructionsPrivate": "",
     "externalRef1": "",
     "externalRef2": ""
