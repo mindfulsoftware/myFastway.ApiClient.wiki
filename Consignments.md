@@ -12,8 +12,8 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
 /api/consignments/{id}/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
 
-## Request Objects
-### New To Contact
+## Objects
+### New To Contact Request
 This request will create a consignment using the Contact information provided. This contact will be saved to your address book if 'Automatically save new contacts to address book' has been selected under Options | Consignments (website)
 
 ```json
@@ -61,7 +61,7 @@ This request will create a consignment using the Contact information provided. T
 }
 ```
 
-### Known To Contact
+### Known To Contact Request
 This request will use a previously saved contact using the **ContactId** provided
 ``` json
 {
@@ -92,7 +92,7 @@ This request will use a previously saved contact using the **ContactId** provide
 }
 ```
 
-### Known My-Item
+### Known My-Item Request
 A previously saved 'My Item' maybe been used by providing a **myItemId**
 ```json
 {
@@ -112,9 +112,8 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   "ExternalRef2": ""
 }
 ```
-## Response Objects
-### Get By Id
-#### Response Object
+### Consignment Response Object
+#### Get By Id
 ```json
 {
   "data": {
