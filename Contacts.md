@@ -32,7 +32,8 @@ Endpoint  | Verb | Paging | Description
 		"placeId": "",
 		"lat": 0,
 		"lng": 0
-	}
+	},
+	"version": "",
 }
 ```
 
