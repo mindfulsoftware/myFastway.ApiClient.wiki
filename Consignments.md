@@ -112,8 +112,8 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   "ExternalRef2": ""
 }
 ```
-### Consignment Response Object
-#### Get By Id
+### Get By Id
+#### Response Object
 ```json
 {
   "data": {
@@ -228,7 +228,48 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   }
 }
 ```
-
+### Get By Date Range
+#### Response Object
+```json
+{
+  "data": [{
+      "itemCount": 2,
+      "price": 19.458600,
+      "tax": 1.945860,
+      "externalRef1": "",
+      "externalRef2": "",
+      "conId": 21326,
+      "toBusinessName": "Tony's Tools",
+      "toContactName": "Tony Receiver",
+      "toStreetAddress": "73 Katoomba St",
+      "toAdditionalDetails": "",
+      "toLocality": "Katoomba",
+      "toStateOrProvince": "NSW",
+      "toPostalCode": "2780",
+      "total": 21.404460,
+      "totalInvoiced": 0.0,
+      "createdOn": "2018-08-17T10:12:15.5733"
+    }, {
+      "itemCount": 2,
+      "price": 19.458600,
+      "tax": 1.945860,
+      "externalRef1": "",
+      "externalRef2": "",
+      "conId": 21325,
+      "toBusinessName": "Tony's Tools",
+      "toContactName": "Tony Receiver",
+      "toStreetAddress": "73 Katoomba St",
+      "toAdditionalDetails": "",
+      "toLocality": "Katoomba",
+      "toStateOrProvince": "NSW",
+      "toPostalCode": "2780",
+      "total": 21.404460,
+      "totalInvoiced": 0.0,
+      "createdOn": "2018-08-17T10:12:15.41"
+    }
+  ]
+}
+```
 ### Quote
 #### Request Object
 The quote end point accepts a consignment object in one of the shapes provided above.
