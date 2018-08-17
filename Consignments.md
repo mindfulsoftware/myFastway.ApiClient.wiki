@@ -271,6 +271,12 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   ]
 }
 ```
+### Labels
+### Request parameters
+?pageSize=A4 (default) - page size will be A4 with 4 labels per page
+?pageSize=4x6 - page size will be 4x6 inch, with one label per page
+#### Response Object
+Getting labels returns a byte array of a pdf file containing the labels
 ### Quote
 #### Request Object
 The quote end point accepts a consignment object in one of the shapes provided above.
