@@ -4,7 +4,7 @@ Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/consignments | GET|Y| returns all consignments
 /api/consignments/{id} | GET|| returns consignment for a given Id
-/api/consignments?from={from}&to={to}&pageNumber={pageNumber}&pageSize={pageSize} | GET|| returns consignments for a given date range
+/api/consignments?from={from}&to={to} | GET|Y| returns consignments for a given date range
 /api/consignments/{id}/labels | GET|| returns all labels for a given consignment
 /api/consignments/{id}/labels/{label} | GET|| returns a label for a given consignment
 /api/consignments/{id}/pending | GET|| returns pending consignments
