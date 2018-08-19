@@ -240,39 +240,22 @@ The format for the from and to query params is YYYYMMDD, e.g. for consignments b
 ```json
 {
   "data": [{
-      "itemCount": 2,
-      "price": 19.458600,
-      "tax": 1.945860,
+      "conId": 0,
+      "toBusinessName": "",
+      "toContactName": "",
+      "toStreetAddress": "",
+      "toAdditionalDetails": "",
+      "toLocality": "",
+      "toStateOrProvince": "",
+      "toPostalCode": "",
+      "price": 0.000000,
+      "tax": 0.000000,
+      "total": 0.000000,
+      "totalInvoiced": 0.0,
+      "itemCount": 0,
       "externalRef1": "",
       "externalRef2": "",
-      "conId": 21326,
-      "toBusinessName": "Tony's Tools",
-      "toContactName": "Tony Receiver",
-      "toStreetAddress": "73 Katoomba St",
-      "toAdditionalDetails": "",
-      "toLocality": "Katoomba",
-      "toStateOrProvince": "NSW",
-      "toPostalCode": "2780",
-      "total": 21.404460,
-      "totalInvoiced": 0.0,
       "createdOn": "2018-08-17T10:12:15.5733"
-    }, {
-      "itemCount": 2,
-      "price": 19.458600,
-      "tax": 1.945860,
-      "externalRef1": "",
-      "externalRef2": "",
-      "conId": 21325,
-      "toBusinessName": "Tony's Tools",
-      "toContactName": "Tony Receiver",
-      "toStreetAddress": "73 Katoomba St",
-      "toAdditionalDetails": "",
-      "toLocality": "Katoomba",
-      "toStateOrProvince": "NSW",
-      "toPostalCode": "2780",
-      "total": 21.404460,
-      "totalInvoiced": 0.0,
-      "createdOn": "2018-08-17T10:12:15.41"
     }
   ]
 }
