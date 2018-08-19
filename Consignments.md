@@ -114,6 +114,7 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
 }
 ```
 ### Get By Id
+#### /api/consignments/{id}
 #### Response Object
 ```json
 {
@@ -230,6 +231,11 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
 }
 ```
 ### Get By Date Range
+#### /api/consignments?from={from}&to={to}
+
+The format for the from and to query params is YYYYMMDD, e.g. for consignments between the 1st and 3rd of August 2018, the query string would be _/api/consignments?from=20180801&to=20180603_
+
+
 #### Response Object
 ```json
 {
