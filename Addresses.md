@@ -84,6 +84,7 @@ When creating a consignment (or new contact as part of a consignment) the from a
 * a street address is provided
 * a locality (suburb) is provided
 * a postcode is provided
+* a valid country is provided (AU, NZ or ZA)
 * a valid lat and lng are provided (or returned from our geocoding search)
 
 #### Request
