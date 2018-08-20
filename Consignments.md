@@ -319,7 +319,7 @@ The consign end point accepts a consignment object in one of the shapes provided
 ```json
 {
   "data": {
-    "consignmentId": 21303
+    "consignmentId": 0
   }
 }
 ```
