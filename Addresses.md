@@ -79,18 +79,12 @@ Once an address is validated, a call can be made to check whether that address i
 ```
 
 ### Validate
-When creating a consignment (or new contact as part of a consignment) the from and to addresses have to be considered valid.  The key rules for  valid address are:
-
-* a street address is provided
-* a locality (suburb) is provided
-* a postcode is provided
-* a valid country is provided (AU, NZ or ZA)
-* a valid lat and lng are provided (or returned from our geocoding search)
+When creating a consignment (or new contact as part of a consignment) the from and to addresses have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Address-Validation))
 
 #### Request
 ```json
 {
-  "streetAddress": "73 Katoomba Street",
+  "streetAddress": "100 Katoomba Street",
   "additionalDetails": "",
   "locality": "Katoomba",
   "stateOrProvince": "NSW",
@@ -98,24 +92,6 @@ When creating a consignment (or new contact as part of a consignment) the from a
   "country": "AU"
 }
 ```
-
-If a lat and lng are not provided, a geocoding call will be made to calculate the values.  As this call is an expensive operation, it is recommended that once you have successfully geocoded your address, that the co-ordinates are saved for future use.
-
-```json
-{
-  "streetAddress": "73 Katoomba Street",
-  "additionalDetails": "",
-  "locality": "Katoomba",
-  "stateOrProvince": "NSW",
-  "postalCode": "2780",
-  "country": "AU",
-  "lat": -33.7140419,
-  "lng": 150.3107353
-}
-```
-
-Any lat and lng values that are provided are considered to be correct
-
 
 #### Response
 
