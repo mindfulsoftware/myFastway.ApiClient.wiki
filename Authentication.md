@@ -5,7 +5,15 @@ Endpoint  | Verb | Paging | Description
 https://identity.fastway.org/connect/token | POST|| returns bearer token
 
 
-## Summary
+To obtain a token, you will require a client_Id, secret and scope to authenticate
+
+**client_id:** obtained from myfastway website under Admin | API
+
+**secret:** obtained from myfastway website under Admin | API
+
+**scope:** fw-fl2-api
+
+## Recommended practice for authentication 
 
 The API is secured using the Oath2 Client Credentials flow. A token with a default lifetime of 60 mins is return after authenticating against **/connect/token** endpoint of the Security Token Server.
 
