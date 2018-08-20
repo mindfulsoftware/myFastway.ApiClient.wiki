@@ -273,8 +273,13 @@ Getting labels returns a byte array of a pdf file containing the labels
 
 _Note:  By default, only labels without scanning events will be available for download i.e. once a courier has interacted with a parcel, the label is no longer available for download._
 
+### Pending
+#### /api/consignments/pending 
+Returns newly created consignments that are yet to have any scanning events (courier interaction) associated with them
 
 ### Quote
+#### /api/consignments/quote
+
 #### Request Object
 The quote end point accepts a consignment object in one of the shapes provided above.
 #### Response Object
