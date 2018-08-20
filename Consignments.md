@@ -19,46 +19,45 @@ This request will create a consignment using the Contact information provided. T
 
 ```json
 {
-	"To" : {
-		"ContactCode" : "",
-		"BusinessName" : "",
-		"ContactName" : "",
-		"PhoneNumber" : "",
-		"Email" : "",
-		"Address" : {
-			"AddressId" : 0,
-			"StreetAddress" : "",
-			"AdditionalDetails" : "",
-			"Locality" : "",
-			"StateOrProvince" : "",
-			"PostalCode" : "",
-			"Lat" : 0,
-			"Lng" : 0,
-			"LatLngHash" : "",
-			"Hash" : ""
-		}
-	},
-	"Items" : [
-		{
-			"Quantity" : 0,
-			"Reference" : "",
-			"PackageType" : "P",
-			"WeightDead" : 0,
-			"WeightCubic" : 0,
-			"Length" : 0,
-			"Width" : 0,
-			"Height" : 0
-		},
-		{
-			"Quantity" : 0,
-			"PackageType" : "S",
-			"SatchelSize" : "A4"
-		}
-	],
-	"InstructionsPublic" : "",
-	"InstructionsPrivate" : "",
-	"ExternalRef1" : "",
-	"ExternalRef2" : ""
+  "To": {
+    "ContactCode": "",
+    "BusinessName": "",
+    "ContactName": "",
+    "PhoneNumber": "",
+    "Email": "",
+    "Address": {
+      "AddressId": 0,
+      "StreetAddress": "",
+      "AdditionalDetails": "",
+      "Locality": "",
+      "StateOrProvince": "",
+      "PostalCode": "",
+      "Lat": 0,
+      "Lng": 0,
+      "Hash": ""
+    }
+  },
+  "Items": [
+    {
+      "Quantity": 0,
+      "Reference": "",
+      "PackageType": "P",
+      "WeightDead": 0,
+      "WeightCubic": 0,
+      "Length": 0,
+      "Width": 0,
+      "Height": 0
+    },
+    {
+      "Quantity": 0,
+      "PackageType": "S",
+      "SatchelSize": "A4"
+    }
+  ],
+  "InstructionsPublic": "",
+  "InstructionsPrivate": "",
+  "ExternalRef1": "",
+  "ExternalRef2": ""
 }
 ```
 
