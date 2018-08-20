@@ -38,4 +38,85 @@ If a non-zero **addressId** is provided,  this previous saved address is conside
 If valid lat and lng co-ordinates are provided, the geocoding process is skipped, with these values begin considered correct.  The **userCreated** flag set to true for all addresses with user provided co-ordinates.
 
 ### Address field only supplied
-Each of the address fields is validated and geocoding is attempted on the information provided.  If geocoding is successful, a lat an lng will be returned as part of the address object.  As gecoding is an expensive operation, it is recommended that once you have successfully geocoded your address, that the co-ordinates are saved for future use.
+Each of the following address fields are validated:
+* streetAddress (cannot be blank)
+* locality (must match a locality from /api/addresses/postalcodes/{postalcode}/localities)
+* stateOrProvince
+* postalCode (must must a postal code from /api/addresses/localities/{locality}/postalcodes)
+* country (must be AU, NZ or ZA)
+
+Geocoding is then attempted on the information provided.  If geocoding is successful, a lat an lng will be returned as part of the address object.  Depending on the information provided many (or no) geocoding results may be returned which will require further action
+
+As gecoding is an expensive operation, it is recommended that once you have successfully geocoded your address, that the co-ordinates are saved for future use.
+
+
+## Error responses
+### Geocoding
+If multiple matches of this address occur, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "GEO_ADDR_VAL",
+      "message": "Address validation failed, multiple matches found (address supplied: 1 Clarence St, Sydney NSW 2000, AU)",
+      "suggestedValues": [
+        "10 Clarence St, Sydney NSW 2000, AU",
+        "11 Clarence St, Sydney NSW 2000, AU"
+      ]
+    }
+  ]
+}
+```
+If no matches of this address occur, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "GEO_ADDR_VAL",
+      "message": "Address validation failed, zero matches found (address supplied: 1 Clarence St, Sydney NSW 2000, AU)"
+    }
+  ]
+}
+```
+
+### Locality / Postalcode error responses
+If we can't find the locality but can find the post code, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "PSC_PC_NF",
+      "message": "Suburb with name 'Saint Ives' cannot be found",
+      "suggestedValues": [
+        "ST IVES",
+        "ST IVES CHASE"
+      ]
+    }
+  ]
+}
+```
+If we can't find the post code but can find the locality, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "PSC_PC_NF",
+      "message": "Post code with value '9999' cannot be found",
+      "suggestedValues": [
+        "2075",
+      ]
+    }
+  ]
+}
+```
+If neither the locality or post code can be found, the HTTP response code will be 400 with a body similar to:
+```json
+{
+  "errors": [
+    { 
+      "code": "PSC_PC_NF",
+      "message": "Cannot find suburb 'Somewhere' at post code '9999'"
+    }
+  ]
+}
+```
