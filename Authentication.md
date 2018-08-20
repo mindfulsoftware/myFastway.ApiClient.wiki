@@ -81,3 +81,7 @@ allows you to provide a **token url**, **client_id** and **secret**
 ![postman oauth2](https://identity.fastway.org/images/wiki/postman-oauth2.png)
  
 Selecting _Request token_, then _Use Token_ will embed a bearer authorization header into your request
+
+## Using Postman (form encoded)
+
+![postman oauth2](https://identity.fastway.org/images/wiki/postman-oauth2-form-enc.png)
