@@ -54,6 +54,8 @@ Endpoint  | Verb | Paging | Description
 
 
 ### Serviced-By
+Once an address is validated, a call can be made to check whether that address is serviced by Fastway.  It is possible to have a valid address which is in a location not currently covered by our network
+
 #### Request 
 ```json
 {
