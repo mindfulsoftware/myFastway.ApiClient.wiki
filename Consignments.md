@@ -270,6 +270,10 @@ The format for the from and to query params is YYYYMMDD, e.g. for consignments b
 * pageSize=4x6 - page size will be 4x6 inch, with one label per page
 #### Response Object
 Getting labels returns a byte array of a pdf file containing the labels
+
+_Note:  By default, only labels without scanning events will be available for download i.e. once a courier has interacted with a parcel, the label is no longer available for download._
+
+
 ### Quote
 #### Request Object
 The quote end point accepts a consignment object in one of the shapes provided above.
