@@ -1,7 +1,11 @@
-
 ## Summary
 
-When saving or updating an address object, either as part of a Contact or Consignment, the address has to be considered valid to proceed.
+Endpoint  | Verb | Paging | Description
+:-------- |--------|:------:|:-----------
+/api/addresses/validate | POST|| validates and geocodes a given address
+
+
+When saving or updating an address object, either as part of a [Contact](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) or [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Consignments), the address has to be considered valid to proceed.
 
 The the principle validation rules for addresses supplied are:
 
