@@ -45,4 +45,17 @@ if (response.IsSuccessStatusCode) {
 
 return null;
 ```
+
+
+## Using Postman
+selecting OAuth2 drop down from the authorization type
+
+
+![postman oauth2](https://identity.fastway.org/images/wiki/postman-authorization-type.png)
+
+
+allows you to provide a **token url**, **client_id** and **secret**
+
+![postman oauth2](https://identity.fastway.org/images/wiki/postman-oauth2.png)
  
+Selecting _Request token_, then _Use Token_ will embed a bearer authorization header into your request
