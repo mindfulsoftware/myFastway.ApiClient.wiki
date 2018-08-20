@@ -314,6 +314,14 @@ The consign end point accepts a consignment object in one of the shapes provided
   }
 }
 ```
+### Delete
+#### /api/consignments/{id}/reason/{deleteReasonId}
+
+Deletes a consignment for the given reason (see below)
+
+
+
+
 
 ### Deleted Reasons
 #### Response Object
