@@ -11,7 +11,7 @@ To obtain a token, you will require a client_Id, secret and scope to authenticat
 
 **secret:** obtained from myfastway website under Admin | API
 
-**scope:** the string **fw-fl2-api**
+
 
 ## Recommended practice for authentication 
 
