@@ -14,7 +14,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/{id}/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
 
 ## Objects
-### New To Contact Request
+### New Contact (receiver) Request
 This request will create a consignment using the Contact information provided. This contact will be saved to your address book if _"Automatically save new contacts to address book"_ has been selected under Options | Consignments (website)
 
 ```json
@@ -62,7 +62,7 @@ This request will create a consignment using the Contact information provided. T
 }
 ```
 
-### Known To Contact Request
+### Known Contact (receiver) Request
 This request will use a previously saved contact using the **ContactId** provided
 ``` json
 {
@@ -119,117 +119,118 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
 ```json
 {
   "data": {
-    "services": [{
-        "conId": 21320,
-        "serviceItemId": 0,
-        "serviceDescription": "Earthquake surcharge",
-        "price": 0.516600,
-        "tax": 0.051660,
-        "total": 0.568260
-      }, {
-        "conId": 21320,
-        "serviceItemId": 0,
-        "serviceDescription": "Fuel surcharge",
-        "price": 1.722000,
-        "tax": 0.172200,
-        "total": 1.894200
-      }
-    ],
-    "conId": 21320,
-    "price": 19.458600,
-    "tax": 1.945860,
-    "total": 21.404460,
+    "conId": 0,
     "from": {
       "contactId": 0,
-      "code": "9015",
-      "businessName": "3MONKEEZ",
-      "contactName": "Andrew Sender",
-      "phoneNumber": "0400 123 4",
-      "email": "mark.a.messner@gmail.com",
+      "code": "",
+      "businessName": "",
+      "contactName": "",
+      "phoneNumber": "",
+      "email": "",
       "instructions": "",
       "address": {
+        "addressId": 0,
+        "streetAddress": "",
+        "additionalDetails": "",
+        "locality": "",
+        "stateOrProvince": "",
+        "postalCode": "",
+        "country": "",
         "lat": 0.0,
         "lng": 0.0,
-        "addressId": 0,
-        "streetAddress": "102 George St",
-        "additionalDetails": "",
-        "locality": "The Rocks",
-        "stateOrProvince": "NSW",
-        "postalCode": "2000",
-        "country": "AU",
         "userCreated": false,
-        "hash": "nhlvcEowP23QUc8q4NVnkQ=="
+        "hash": ""
       }
     },
     "to": {
       "contactId": 0,
       "code": "",
-      "businessName": "Tony's Tools",
-      "contactName": "Tony Receiver",
-      "phoneNumber": "0400 123 456",
-      "email": "tony@tonystools.com.au",
+      "businessName": "",
+      "contactName": "",
+      "phoneNumber": "",
+      "email": "",
       "instructions": "",
       "address": {
+        "addressId": 0,
+        "streetAddress": "",
+        "additionalDetails": "",
+        "locality": "",
+        "stateOrProvince": "",
+        "postalCode": "",
+        "country": "",
         "lat": 0.0,
         "lng": 0.0,
-        "addressId": 0,
-        "streetAddress": "73 Katoomba St",
-        "additionalDetails": "",
-        "locality": "Katoomba",
-        "stateOrProvince": "NSW",
-        "postalCode": "2780",
-        "country": "AU",
         "userCreated": false,
-        "hash": "YCVgFVu334pTMOdlsvJ7Bw=="
+        "hash": ""
       }
     },
     "items": [{
-        "conItemId": 1,
-        "label": "XY0000025879",
-        "price": 9.770000,
-        "tax": 0.977000,
-        "total": 10.747000,
-        "services": [],
+        "conItemId": 0,
         "quantity": 1,
         "reference": "Parcel",
-        "packageTypeId": 0,
         "packageType": "P",
         "myItemId": null,
-        "myItemCode": null,
         "satchelSize": "",
-        "weightDead": 5.00,
-        "weightCubic": 0.0,
-        "length": 25.00,
-        "width": 10.00,
-        "height": 10.00
-      }, {
-        "conItemId": 2,
-        "label": "XZ0000002511",
-        "price": 7.450000,
-        "tax": 0.745000,
-        "total": 8.195000,
-        "services": [],
-        "quantity": 1,
-        "reference": "Satchel",
-        "packageTypeId": 0,
-        "packageType": "S",
-        "myItemId": null,
-        "myItemCode": null,
-        "satchelSize": "A4",
         "weightDead": 0.00,
-        "weightCubic": 0.0,
         "length": 0.00,
         "width": 0.00,
-        "height": 0.00
+        "height": 0.00,
+        "weightCubic": 0.0,
+        "label": "",
+        "price": 0.000000,
+        "tax": 0.000000,
+        "total": 0.000000,
+        "services": [],
       }
     ],
+    "price": 0.000000,
+    "tax": 0.000000,
+    "total": 0.000000,
     "instructionsPublic": "",
     "instructionsPrivate": "",
     "externalRef1": "",
-    "externalRef2": ""
+    "externalRef2": "",
+    "services": [{
+        "serviceItemId": 0,
+        "serviceDescription": "",
+        "price": 0.000000,
+        "tax": 0.000000,
+        "total": 0.000000
+      }
+    ],
   }
 }
 ```
+
+**items.satchelSize** (length: 2)  
+
+Size|Description|Notes
+:--|:-----------|:--
+A2|(42.0 x 59.4cm)|
+A3|(29.7 x 42.0cm)|
+A4|(21.0 x 29.7cm)|
+A5|(14.8 x 21.0cm)|
+DL|(9.9cm x 21.0cm)| NZ only
+
+
+**items.weightCubic** - (read only) The calculated cubic weight of the package from the length, width and height dimensions
+
+**items.packageType** (length: 1) 
+
+Type|Description
+:--|:-----------
+P|Package
+S|Satchel
+
+
+**instructionsPublic** (length: 500) Special Instructions, which a printed on the label. Note: Only the first 150 characters will be printed on the label
+
+**instructionsPrivate** (length: 500) Private (internal) instructions, not visible to the receiver
+
+**externalRef1** (length: 100) reference field which can be used to link consignments to external systems
+
+**externalRef2** (length: 100) reference field which can be used to link consignments to external systems
+
 ### Get By Date Range
 #### /api/consignments?from={from}&to={to}
 
