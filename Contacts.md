@@ -9,6 +9,8 @@ Endpoint  | Verb | Paging | Description
 /api/contacts | PUT|| updates existing Contact
 /api/contacts/{contactId} | DELETE|| deletes a contact for a given Id
 
+### Post
+For a contact to be successfully saved, the address will have to be considered valid
 
 ## Objects
 ### Contact Request
