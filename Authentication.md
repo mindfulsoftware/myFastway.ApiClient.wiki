@@ -11,7 +11,12 @@ To obtain a token, you will require a client_Id, secret and scope to authenticat
 
 **secret:** obtained from myfastway website under Admin | API
 
+**scope:** is determined by country
 
+country| scope | 
+:----- |:------|
+Australia | fw-fl2-api-au
+New Zealand | fw-fl2-api-nz
 
 ## Recommended practice for authentication 
 
