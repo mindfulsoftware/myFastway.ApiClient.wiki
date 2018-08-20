@@ -303,6 +303,10 @@ The quote end point accepts a consignment object in one of the shapes provided a
   }
 }
 ```
+
+**items.productType** The type of product being quoted on.  This is either **labels** (which includes labels and satchels) or **service** which is a mandatory service associated with item e.g. an on-forward / rural service
+
+
 ### Consign
 #### Request Object
 The consign end point accepts a consignment object in one of the shapes provided above.
