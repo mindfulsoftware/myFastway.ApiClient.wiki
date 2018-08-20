@@ -10,7 +10,7 @@ Endpoint  | Verb | Paging | Description
 /api/contacts/{contactId} | DELETE|| deletes a contact for a given Id
 
 ### Post
-For a contact to be successfully saved, the address will have to be considered valid
+For a contact to be successfully saved, the address will have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Address-Validation))
 
 ## Objects
 ### Contact Request
