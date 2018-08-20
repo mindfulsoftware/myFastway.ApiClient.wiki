@@ -32,6 +32,7 @@ This request will create a consignment using the Contact information provided. T
       "Locality": "",
       "StateOrProvince": "",
       "PostalCode": "",
+      "Country": "",
       "Lat": 0,
       "Lng": 0,
       "Hash": ""
@@ -65,30 +66,30 @@ This request will create a consignment using the Contact information provided. T
 This request will use a previously saved contact using the **ContactId** provided
 ``` json
 {
-	"To" : {
-		"ContactId" : 0
-	},
-	"Items" : [
-		{
-			"Quantity" : 0,
-			"Reference" : "",
-			"PackageType" : "P",
-			"WeightDead" : 0,
-			"Length" : 0,
-			"Width" : 0,
-			"Height" : 0
-		},
-		{
-			"Quantity" : 0,
-			"Reference" : "",
-			"PackageType" : "S",
-			"SatchelSize" : "A4"
-		}
-	],
-	"InstructionsPublic" : "",
-	"InstructionsPrivate" : "",
-	"ExternalRef1" : "",
-	"ExternalRef2" : ""
+  "To": {
+    "ContactId": 0
+  },
+  "Items": [
+    {
+      "Quantity": 0,
+      "Reference": "",
+      "PackageType": "P",
+      "WeightDead": 0,
+      "Length": 0,
+      "Width": 0,
+      "Height": 0
+    },
+    {
+      "Quantity": 0,
+      "Reference": "",
+      "PackageType": "S",
+      "SatchelSize": "A4"
+    }
+  ],
+  "InstructionsPublic": "",
+  "InstructionsPrivate": "",
+  "ExternalRef1": "",
+  "ExternalRef2": ""
 }
 ```
 
