@@ -7,7 +7,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments?from={from}&to={to} | GET|Y| returns consignments for a given date range
 /api/consignments/{id}/labels | GET|| returns all labels for a given consignment
 /api/consignments/{id}/labels/{label} | GET|| returns a label for a given consignment
-/api/consignments/{id}/pending | GET|| returns pending consignments
+/api/consignments/pending | GET|| returns pending consignments
 /api/consignments/quote | POST|| returns quote
 /api/consignments | POST|| create new consignments
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
