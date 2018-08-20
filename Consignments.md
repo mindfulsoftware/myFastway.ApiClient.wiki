@@ -281,23 +281,23 @@ The quote end point accepts a consignment object in one of the shapes provided a
 ```json
 {
   "data": {
-    "price": 17.220000,
-    "tax": 1.722000,
-    "total": 18.942000,
+    "price": 0.000000,
+    "tax": 0.000000,
+    "total": 0.000000,
     "items": [{
         "productType": "Labels",
         "description": "A4 satchel",
         "quantity": 1,
-        "price": 7.450000,
-        "tax": 0.745000,
-        "total": 8.195000
+        "price": 0.000000,
+        "tax": 0.000000,
+        "total": 0.000000
       }, {
         "productType": "Labels",
         "description": "Parcel of 5.00kg dead, 0.63kg cubic (25cm x 10cm x 10cm)",
         "quantity": 1,
-        "price": 9.770000,
-        "tax": 0.977000,
-        "total": 10.747000
+        "price": 0.000000,
+        "tax": 0.000000,
+        "total": 0.000000
       }
     ]
   }
