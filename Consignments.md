@@ -11,7 +11,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/quote | POST|| returns quote
 /api/consignments | POST|| create new consignments
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
-/api/consignments/{id}/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
+/api/consignments/{id}/reason/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
 
 ## Objects
 ### New Contact (receiver) Request
