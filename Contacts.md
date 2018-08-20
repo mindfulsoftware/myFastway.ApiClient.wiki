@@ -17,25 +17,25 @@ For a contact to be successfully saved, the address will have to be considered v
 
 ```json
 {
-	"code": "",
-	"businessName": "",
-	"displayName": "",
-	"contactName": "",
-	"phoneNumber": "",
-	"email": "",
-	"instructions": "",
-	"address": {
-		"streetAddress": "",
-		"additionalDetails": "",
-		"locality": "",
-		"stateOrProvince": "",
-		"postalCode": "",
-		"country": "",
-		"placeId": "",
-		"lat": 0,
-		"lng": 0
-	},
-	"version": "",
+  "code": "",
+  "businessName": "",
+  "displayName": "",
+  "contactName": "",
+  "phoneNumber": "",
+  "email": "",
+  "instructions": "",
+  "address": {
+    "streetAddress": "",
+    "additionalDetails": "",
+    "locality": "",
+    "stateOrProvince": "",
+    "postalCode": "",
+    "country": "",
+    "placeId": "",
+    "lat": 0,
+    "lng": 0
+  },
+  "version": ""
 }
 ```
 
@@ -48,34 +48,34 @@ For a contact to be successfully saved, the address will have to be considered v
 
 ```json
 {
-	"contactId": 0,
-	"code": "",
-	"businessName": "",
-	"displayName": "",
-	"contactName": "",
-	"phoneNumber": "",
-	"email": "",
-	"instructions": "",
-	"address": {
-		"addressId": 0,		
-		"streetAddress": "",
-		"additionalDetails": "",
-		"locality": "",
-		"stateOrProvince": "",
-		"postalCode": "",
-		"country": "",
-		"placeId": "",
-		"lat": 0,
-		"lng": 0,
-		"userCreated": false,
-		"hash": "",
-		"updatedOn": "",
-		"updatedBy": ""
-	},
-	"hash": "",
-	"version": "",
-	"updatedOn": "",
-	"updatedBy": ""
+  "contactId": 0,
+  "code": "",
+  "businessName": "",
+  "displayName": "",
+  "contactName": "",
+  "phoneNumber": "",
+  "email": "",
+  "instructions": "",
+  "address": {
+    "addressId": 0,
+    "streetAddress": "",
+    "additionalDetails": "",
+    "locality": "",
+    "stateOrProvince": "",
+    "postalCode": "",
+    "country": "",
+    "placeId": "",
+    "lat": 0,
+    "lng": 0,
+    "userCreated": false,
+    "hash": "",
+    "updatedOn": "",
+    "updatedBy": ""
+  },
+  "hash": "",
+  "version": "",
+  "updatedOn": "",
+  "updatedBy": ""
 }
 ```
 
