@@ -77,6 +77,13 @@ Endpoint  | Verb | Paging | Description
 ```
 
 ### Validate
+When creating a consignment (or new contact as part of a consignment) the from and to addresses have to be considered valid.  The key rules for  valid address are:
+
+* a street address is provided
+* a locality (suburb) is provided
+* a postcode is provided
+* a valid lat and lng are provided (or returned from our geocoding search)
+
 #### Request
 ```json
 {
@@ -88,7 +95,9 @@ Endpoint  | Verb | Paging | Description
   "country": "AU"
 }
 ```
-or if you know the exact latitude and longitude of the address:
+
+If a lat and lng are not provided, a geocoding call will be made to calculate the values.  As this call is an expensive operation, it is recommended that once you have successfully geocoded your address, that the co-ordinates are saved for future use.
+
 ```json
 {
   "streetAddress": "73 Katoomba Street",
@@ -101,6 +110,10 @@ or if you know the exact latitude and longitude of the address:
   "lng": 150.3107353
 }
 ```
+
+Any lat and lng values that are provided are considered to be correct
+
+
 #### Response
 
 ```json
