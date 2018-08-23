@@ -33,7 +33,8 @@ Endpoint  | Verb | Paging | Description
     "length": 0,
     "width": 0,
     "height": 0,
-    "weightCubic": 0.1
+    "weightCubic": 0.1,
+    "version": "AAAAAAAHnIY="
 }
 ```
 **description** - (read only) A description derived from the weight and dimensions provided
