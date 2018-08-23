@@ -12,6 +12,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments | POST|| create new consignments
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
 /api/consignments/{id}/reason/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
+/api/consignments/{id}/undelete | PUT|| restores a deleted consignment
 
 ## Objects
 ### New Contact (receiver) Request
@@ -348,3 +349,6 @@ Deletes a consignment for the given reason (see below)
   ]
 }
 ```
+### Undelete
+#### /api/consignments/{id}/undelete
+Restores a deleted consignment
