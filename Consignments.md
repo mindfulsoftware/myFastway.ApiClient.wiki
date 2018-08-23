@@ -277,7 +277,31 @@ _Note:  By default, only labels without scanning events will be available for do
 ### Pending
 #### /api/consignments/pending 
 Returns newly created consignments that are yet to have any scanning events (courier interaction) associated with them
-
+#### Response Object
+```json
+{
+  "data": [{
+      "conTotal": 0.00,
+      "conTotalInvoiced": 0.00,
+      "conTotalPending": 0.00,
+      "toAddress": "",
+      "conId": 0,
+      "toBusinessName": "",
+      "toContactName": "",
+      "createdOn": "2018-08-23T14:17:55.0867"
+    }, {
+      "conTotal": 0.00,
+      "conTotalInvoiced": 0.00,
+      "conTotalPending": 0.00,
+      "toAddress": "",
+      "conId": 0,
+      "toBusinessName": "",
+      "toContactName": "",
+      "createdOn": "2018-08-23T14:16:05.5367"
+    }
+  ]
+}
+```
 ### Quote
 #### /api/consignments/quote
 
