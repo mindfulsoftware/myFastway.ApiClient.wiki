@@ -41,4 +41,4 @@ Endpoint  | Verb | Paging | Description
 
 **weightCubic** - (read only) The calculated cubic weight of the package from  the length, width and height dimensions 
 
-**weightCubic** - (read only) This stamp is used to determine whether the object has been updated by another user. This field is require for updates (PUT)
+**version** - (read only) This stamp is used to determine whether the object has been updated by another user. This field is require for updates (PUT)
