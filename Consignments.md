@@ -167,7 +167,6 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
     },
     "items": [{
         "conItemId": 0,
-        "quantity": 1,
         "reference": "Parcel",
         "packageType": "P",
         "myItemId": null,
