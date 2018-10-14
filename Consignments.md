@@ -186,6 +186,7 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
     "price": 0.000000,
     "tax": 0.000000,
     "total": 0.000000,
+    "itemCount": 1,
     "instructionsPublic": "",
     "instructionsPrivate": "",
     "externalRef1": "",
