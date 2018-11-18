@@ -1,5 +1,5 @@
 ## ********************************************************************
-## Note: Not Implemented, Placeholder documentation
+## Note: Not Implemented, placeholder documentation
 ## ********************************************************************
 
 ## Endpoints
