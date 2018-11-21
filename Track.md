@@ -1,7 +1,3 @@
-## ********************************************************************
-## Note: Not Implemented, placeholder documentation
-## ********************************************************************
-
 ## Endpoints
 
 Endpoint  | Verb | Paging | Description
