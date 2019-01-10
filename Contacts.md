@@ -9,6 +9,9 @@ Endpoint  | Verb | Paging | Description
 /api/contacts | PUT|| updates existing Contact
 /api/contacts/{contactId} | DELETE|| deletes a contact for a given Id
 
+### Search
+Search Contacts by Code, BusinessName, ContactName or within the Address object, the StreetAddress or Locality fields.
+
 ### Post
 For a contact to be successfully saved, the address will have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Address-Validation))
 
