@@ -60,17 +60,18 @@ If multiple matches of this address occur, the HTTP response code will be 400 wi
 ```json
 {
   "errors": [
-    { 
+    {
       "code": "GEO_ADDR_VAL",
-      "message": "Address validation failed, multiple matches found (address supplied: 1 Clarence St, Sydney NSW 2000, AU)",
+      "message": "Address validation failed, multiple matches found (address supplied: 1 George St, Sydney NSW 2000, AU)",
       "suggestedValues": [
-        "10 Clarence St, Sydney NSW 2000, AU",
-        "11 Clarence St, Sydney NSW 2000, AU"
+        "{\"PlaceId\":\"ChIJAWEuLzyuEmsR8p9SVmS6Zz4\",\"Lat\":-33.873556,\"Lng\":151.206631,\"UpdatedOn\":\"2019-01-10T14:12:07.861288+11:00\",\"UpdatedBy\":\"\",\"AddressId\":0,\"StreetAddress\":\"1 George St\",\"AdditionalDetails\":\"\",\"Locality\":\"Sydney\",\"StateOrProvince\":\"NSW\",\"PostalCode\":\"2000\",\"Country\":\"AU\",\"UserCreated\":false,\"Hash\":\"AgqCSsn3RHs7t+tapC7rtg==\"}"
       ]
     }
   ]
 }
 ```
+The suggested values are an array of serialised Address models which can be reused by other endpoints expecting this signature.
+
 If no matches of this address occur, the HTTP response code will be 400 with a body similar to:
 ```json
 {
