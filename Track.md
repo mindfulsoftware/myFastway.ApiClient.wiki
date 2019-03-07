@@ -2,7 +2,7 @@
 
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|:-----------
-/api/track | GET|Y| returns all tracking events for a given label
+/api/track/label/{label} | GET|Y| returns all tracking events for a given label
 
 ## Response Objects
 ### Track
