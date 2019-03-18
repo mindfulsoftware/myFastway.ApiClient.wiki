@@ -67,6 +67,19 @@ Once an address is validated, a call can be made to check whether that address i
 }
 ```
 
+**fromRF** - The Regional Franchise where the Parcel will be being collected from.  A list of Franchise Codes can be found [here](/mindfulsoftware/myFastway.ApiClient/wiki/Franchise-Codes)
+
+**locality** - The delivery Locality / Suburb
+
+**postalCode** - The delivery Postcode
+
+**lat** - The delivery Latitude
+
+**lng** - The delivery Longitude
+
+
+
+
 #### Response
 ```json
 {
