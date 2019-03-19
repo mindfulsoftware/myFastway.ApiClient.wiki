@@ -91,13 +91,16 @@ Once an address is validated, a call can be made to check whether that address i
 }
 ```
 
-**Deeded** - The delivery address, is deeded within the Fastway network.  The delivery will not be on-forwarded to a partner (or for NZ attract Rural Services)
+**Deeded** - The delivery address, is deeded within the Fastway network.  The delivery will not be on-forwarded to a agent (or for NZ attract Rural Services)
 
 **RF** - The Regional Franchise responsible for delivery 
 
 **CF** - The Courier Franchise responsible for delivery 
 
 **Zone** - In the case where the delivery will be on-forwarded, this field will be populated with the on-forwarding zone (typically ONF1, ONF2, etc)
+
+When delivery is into an onforward area, Fastway are arranging the delivery via an onforward agent, however a delivery to door is still expected. There are situations where service cycles are limited and the final mile delivery agent or Fastway may contact the receiver to see if they want to arrange collection from a township etc to get it quicker, however delivery to door is still the standard Fastway service
+
 
 **SubDepot** - Within New Zealand, there a localised smaller depots. This is populated with the SubDepot code, if one is to be used for the delivery
 
