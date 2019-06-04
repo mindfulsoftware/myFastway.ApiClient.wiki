@@ -1,7 +1,7 @@
 ## Authentication
 Before using the API, you must have a valid **client_id** and **secret** which can be obtained under the Administration Section of the myFastway portal.
 
-Please see the [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Authentication) for obtaining an renewing an **access_token**
+Please see the [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Authentication) for obtaining an renewing an **access_token**
 
 
 ## Endpoints
@@ -9,14 +9,14 @@ The following Endpoints are available within the myFastway API:
 
 Endpoint  | GET | POST | PUT | DELETE | Other 
 --------- | :---:| :---:| :---:| :---: | :---
-[Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Accounts) | X |  |  |  | available, pending, balances
-[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Addresses) | X |  |  |  | localities, serviced-by, validate
-[Consignment-Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignment-Services) | X |  |  |  |
-[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
-[Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Contacts) | X | X | X | X | search
-[My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-My-Items) | X | X | X | X | 
-[Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Track) | X |||| 
-[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Utils)||||| calc-cubic
+[Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Accounts) | X |  |  |  | available, pending, balances
+[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Addresses) | X |  |  |  | localities, serviced-by, validate
+[Consignment-Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignment-Services) | X |  |  |  |
+[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
+[Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Contacts) | X | X | X | X | search
+[My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-My-Items) | X | X | X | X | 
+[Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Track) | X |||| 
+[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Utils)||||| calc-cubic
 
 ## Endpoint Versioning
 The api supports the following versioning methods
@@ -86,7 +86,7 @@ In cases where a bad request is returned, an error object will provide further d
   ]
 }
 ```
-The list of available errors are located [here](/mindfulsoftware/myFastway.ApiClient/wiki/Error-Codes)
+The list of available errors are located [here](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Error-Codes)
 
 In the case where the error is an incorrectly defined lookup value (e.g. suburb or postcode), a list a valid alternatives are provided in the **suggestedValues** array
 

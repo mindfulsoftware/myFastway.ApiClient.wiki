@@ -5,7 +5,7 @@ Endpoint  | Verb | Paging | Description
 /api/addresses/validate | POST|| validates and geocodes a given address
 
 
-When saving or updating an address object, either as part of a [Contact](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Contacts) or [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignments), the address has to be considered valid to proceed.
+When saving or updating an address object, either as part of a [Contact](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Contacts) or [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments), the address has to be considered valid to proceed.
 
 The the principle validation rules for addresses supplied are:
 

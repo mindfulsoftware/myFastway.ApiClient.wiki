@@ -13,7 +13,7 @@ Endpoint  | Verb | Paging | Description
 Search Contacts by Code, BusinessName, ContactName or within the Address object, the StreetAddress or Locality fields.
 
 ### Post
-For a contact to be successfully saved, the address will have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Address-Validation))
+For a contact to be successfully saved, the address will have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation))
 
 ## Objects
 ### Contact Request

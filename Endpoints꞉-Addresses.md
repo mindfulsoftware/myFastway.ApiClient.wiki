@@ -67,7 +67,7 @@ Once an address is validated, a call can be made to check whether that address i
 }
 ```
 
-**fromRF** - The Regional Franchise where the Parcel will be being collected from.  A list of Franchise Codes can be found [here](/mindfulsoftware/myFastway.ApiClient/wiki/Franchise-Codes)
+**fromRF** - The Regional Franchise where the Parcel will be being collected from.  A list of Franchise Codes can be found [here](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Franchise-Codes)
 
 **locality** - The delivery Locality / Suburb
 
@@ -109,7 +109,7 @@ When delivery is into an onforward area, Fastway are arranging the delivery via 
 
 
 ### Validate
-When creating a consignment (or new contact as part of a consignment) the from and to addresses have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Address-Validation))
+When creating a consignment (or new contact as part of a consignment) the from and to addresses have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation))
 
 #### Request
 ```json
