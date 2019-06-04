@@ -1,7 +1,7 @@
 ## Authentication
 Before using the API, you must have a valid **client_id** and **secret** which can be obtained under the Administration Section of the myFastway portal.
 
-Please see the [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Authentication) for obtaining an renewing an **access_token**
+Please see the [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Authentication) for obtaining an renewing an **access_token**
 
 
 ## Endpoints
@@ -9,14 +9,14 @@ The following Endpoints are available within the myFastway API:
 
 Endpoint  | GET | POST | PUT | DELETE | Other 
 --------- | :---:| :---:| :---:| :---: | :---
-[Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Accounts) | X |  |  |  | available, pending, balances
-[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Addresses) | X |  |  |  | localities, serviced-by, validate
-[Consignment-Services](/mindfulsoftware/myFastway.ApiClient/wiki/Consignment-Services) | X |  |  |  |
-[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
-[Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Contacts) | X | X | X | X | search
-[My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/My-Items) | X | X | X | X | 
-[Track](/mindfulsoftware/myFastway.ApiClient/wiki/Track) | X |||| 
-[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Utils)||||| calc-cubic
+[Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Accounts) | X |  |  |  | available, pending, balances
+[Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Addresses) | X |  |  |  | localities, serviced-by, validate
+[Consignment-Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignment-Services) | X |  |  |  |
+[Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
+[Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Contacts) | X | X | X | X | search
+[My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-My-Items) | X | X | X | X | 
+[Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Track) | X |||| 
+[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Utils)||||| calc-cubic
 
 ## Endpoint Versioning
 The api supports the following versioning methods
