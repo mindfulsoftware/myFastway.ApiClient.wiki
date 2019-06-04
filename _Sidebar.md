@@ -1,7 +1,7 @@
   * [Home](/mindfulsoftware/myFastway.ApiClient/wiki)
   * Principles
-    * [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Authentication)
-    * [Address Validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Address-Validation)
+    * [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Authentication)
+    * [Address Validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation)
   * [Endpoints](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints)
     * [Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Accounts)
     * [Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Addresses)
