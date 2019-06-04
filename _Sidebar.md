@@ -1,0 +1,18 @@
+  * [Home](/mindfulsoftware/myFastway.ApiClient/wiki)
+  * Principles
+    * [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Authentication)
+    * [Address Validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%3A-Address-Validation)
+  * [Endpoints](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints)
+    * [Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Accounts)
+    * [Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Addresses)
+    * [Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignments)
+    * [Consignments Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Consignment-Services)
+    * [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Contacts)
+    * [My Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-My-Items)
+    * [Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Track)
+    * [Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Utils)
+  * Codes
+    * [Error Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%3A-Error-Codes)
+    * [Franchise Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%3A-Franchise-Codes)
+
+
