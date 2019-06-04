@@ -12,7 +12,7 @@
     * [Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Track)
     * [Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%3A-Utils)
   * Codes
-    * [Error Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%3A-Error-Codes)
+    * [Error Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Error-Codes)
     * [Franchise Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%3A-Franchise-Codes)
 
 
