@@ -11,8 +11,8 @@ Endpoint  | GET | POST | PUT | DELETE | Other
 --------- | :---:| :---:| :---:| :---: | :---
 [Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Accounts) | X |  |  |  | available, pending, balances
 [Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Addresses) | X |  |  |  | localities, serviced-by, validate
-[Consignment-Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignment-Services) | X |  |  |  |
 [Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments) | X | X || X | deleted-reasons, labels, pending, quote, undelete
+[Consignment-Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignment-Services) | X |  |  |  |
 [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Contacts) | X | X | X | X | search
 [My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-My-Items) | X | X | X | X | 
 [Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Track) | X |||| 
