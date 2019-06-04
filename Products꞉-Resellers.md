@@ -2,15 +2,17 @@
 Resellers have the ability to consign from anywhere within the Fastway network.  To become a reseller,  please contact your Account Manager to determine if this product is right for you
 
 ## Consigning - Additional Properties 
-To consign as a reseller, an additional fields are required:
+In addition to the standard requirements when creating a [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments), the following reseller options must be included:
 
-A **ConTypeId** property is required to be set to **5**
-A validated **from** address object.  The from address is required to be within the Fastway network
+1. A **conTypeId** property is required to be set to **5**
+2. A validated **from** address object (or contactId) from within the Fastway network
+
+Note:  All [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation) rules apply when Validating the **from** address
 
 ```json
 {
-  "ConTypeId": 5    
-  "From": {
+  "conTypeId": 5,    
+  "from": {
     "ContactCode": "",
     "BusinessName": "",
     "ContactName": "",
@@ -33,3 +35,18 @@ A validated **from** address object.  The from address is required to be within 
 }
 ```
 
+### Known Contacts (sender or receiver) Request
+As with a standard consignment, previously saved contacts can be used for both the sender and the receiver using the ContactId
+
+```json
+{
+  "conTypeId": 5,    
+  "from": {
+    "ContactId": 0,
+  },
+  "to": {
+    "ContactId": 0,
+  },
+  ....
+}
+```
