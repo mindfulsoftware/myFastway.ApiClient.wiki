@@ -1,4 +1,4 @@
-![MyFastway](https://myfastway.com.au/assets/common/github-sidebar-logo.png)
+![MyFastway](https://myfastway.com.au/assets/common/github-sidebar-logo2.png)
 
   * [Home](/mindfulsoftware/myFastway.ApiClient/wiki)
   * Principles
