@@ -2,6 +2,8 @@
   * Principles
     * [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Authentication)
     * [Address Validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation)
+  * Products
+    * [Resellers](https://github.com/mindfulsoftware/myFastway.ApiClient/wiki/Products%EA%9E%89-Resellers)
   * [Endpoints](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints)
     * [Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Accounts)
     * [Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Addresses)
