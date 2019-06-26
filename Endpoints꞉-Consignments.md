@@ -15,7 +15,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/{id}/undelete | PUT|| restores a deleted consignment
 
 ## Objects
-### New Contact (receiver) Request
+### Create Consignment with New Contact (receiver) Request
 This request will create a consignment using the Contact information provided. This contact will be saved to your address book if _"Automatically save new contacts to address book"_ has been selected under Options | Consignments (website)
 
 ```json
@@ -69,7 +69,7 @@ This request will create a consignment using the Contact information provided. T
 }
 ```
 
-### Known Contact (receiver) Request
+### Create Consignment with known Contact (receiver) Request
 This request will use a previously saved contact using the **ContactId** provided
 ``` json
 {
@@ -106,7 +106,7 @@ This request will use a previously saved contact using the **ContactId** provide
 }
 ```
 
-### Known My-Item Request
+### Create Consignment with known My-Item Request
 A previously saved 'My Item' maybe been used by providing a **myItemId**
 ```json
 {
@@ -132,7 +132,7 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   "ExternalRef2": ""
 }
 ```
-### Get By Id
+### Get Consignment By Id
 #### /api/consignments/{id}
 #### Response Object
 ```json
