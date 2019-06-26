@@ -132,6 +132,11 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   "ExternalRef2": ""
 }
 ```
+### Create Consignment with Optional Services
+To add optional services to your consignment please see [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
+
+
+
 ### Get Consignment By Id
 #### /api/consignments/{id}
 #### Response Object
