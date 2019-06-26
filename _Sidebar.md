@@ -19,6 +19,6 @@
     * [Consignment Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Consignment-Types)
     * [Error Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Error-Codes)
     * [Franchise Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Franchise-Codes)
-    * [Services Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
+    * [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
 
 
