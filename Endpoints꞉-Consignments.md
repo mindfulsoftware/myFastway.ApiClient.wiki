@@ -56,6 +56,12 @@ This request will create a consignment using the Contact information provided. T
       "SatchelSize": "A4"
     }
   ],
+  "Services": [
+    {
+      "ServiceCode": "",
+      "ServiceItemCode": ""
+    }
+  ],       
   "InstructionsPublic": "",
   "InstructionsPrivate": "",
   "ExternalRef1": "",
@@ -87,6 +93,12 @@ This request will use a previously saved contact using the **ContactId** provide
       "SatchelSize": "A4"
     }
   ],
+  "Services": [
+    {
+      "ServiceCode": "",
+      "ServiceItemCode": ""
+    }
+  ],
   "InstructionsPublic": "",
   "InstructionsPrivate": "",
   "ExternalRef1": "",
@@ -106,6 +118,12 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
       "myItemId": 0,
       "Quantity": 0,
       "Reference": ""
+    }
+  ],
+  "Services": [
+    {
+      "ServiceCode": "",
+      "ServiceItemCode": ""
     }
   ],
   "InstructionsPublic": "",

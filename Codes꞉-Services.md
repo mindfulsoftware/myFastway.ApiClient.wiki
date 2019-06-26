@@ -1,10 +1,38 @@
 ## Opt-In Services
 Opt-In Services are assigned by your Regional Franchise.  The available Opt-In Services by country are:
 
+Opt-In Services can be added to a Consignment Request object via the Services property (Array).  Each Service is added to the array as object containing the Service Code and the Service Item code.
+
+```json
+{
+  "Services": [
+    {
+      "ServiceCode": "",
+      "ServiceItemCode": ""
+    }
+  ]
+}
+```
+
+Example:
+To add a 'Leave at door' Service to a consignment the object would be 
+
+```json
+{
+  "Services": [
+    {
+      "ServiceCode": "DELOPT",
+      "ServiceItemCode": "ATL"
+    }
+  ]
+}
+```
+
+
 ### Australia
 #### Delivery Options
 ##### Service Code: DELOPT
-Item Code | Description
+Service Item Code | Description
 |:-----|:----|
  ATL | Leave at Door
  SEC | Signature Required
@@ -14,7 +42,7 @@ Item Code | Description
 ### New Zealand
 #### Delivery Options
 ##### Service Code: DELOPT
-Item Code | Description
+Service Item Code | Description
 |:-----|:----|
  ATL | Leave at Door
  SEC | Signature Required
