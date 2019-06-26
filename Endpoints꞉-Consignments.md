@@ -133,7 +133,35 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
 }
 ```
 ### Create Consignment with Optional Services
-To add optional services to your consignment please see [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
+Opt-In Services can be added to a Consignment Request object via the Services property (Array).  Each Service is added to the array as object containing the Service Code and the Service Item code.
+
+```json
+{
+  "Services": [
+    {
+      "ServiceCode": "",
+      "ServiceItemCode": ""
+    }
+  ]
+}
+```
+
+Example:
+To add a 'Leave at door' Service to a consignment the object would be 
+
+```json
+{
+  "Services": [
+    {
+      "ServiceCode": "DELOPT",
+      "ServiceItemCode": "ATL"
+    }
+  ]
+}
+```
+
+
+Please see [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services) to see the available options (note: these may have to be set up by your Regional Franchise in advance)
 
 
 
