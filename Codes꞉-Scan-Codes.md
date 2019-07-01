@@ -1,4 +1,4 @@
-There are many different scanning events that can occur, the more common generic events are:
+There are many different scanning events that are received from our couriers and network. The more common generic events are:
 
 Code | Description
 -----|-----
