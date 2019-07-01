@@ -11,7 +11,6 @@ D35 | Your parcel has been lost or destroyed
 DAM | Damaged
 ONB | Onboard with Courier
 ONF | On forward
-ONF | Onforward to rural delivery
 PPP | Pickup
 RFS | Consignee Refused Delivery
 RTS | Return to Sender
