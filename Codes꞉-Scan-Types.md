@@ -1,4 +1,4 @@
-There are 3 different types of scan:
+There are 3 different types of scan.  Each scan Type can have many 
 
 Code | Description
 |:-----:|-----
