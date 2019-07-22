@@ -20,6 +20,7 @@
     * [Error Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Error-Codes)
     * [Franchise Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Franchise-Codes)
     * [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
+    * [Pickup Cycles](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Cycles)
     * [Pickup Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Types)
     * [Scan Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Codes)
     * [Scan Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Types)
