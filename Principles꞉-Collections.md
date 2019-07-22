@@ -16,3 +16,6 @@ When consigning, a default **PickupTypeId** and **PickupDetails** property are a
 **pickupDetails.preferredPickupDate** - This is the preferred collection date, defaulting to todays date
 
 **pickupDetails.preferredPickupCycleId** - This is the preferred [Pickup Cycle](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Cycles), defaulting to 'NextCycle'
+
+
+These properties can be overridden on a per consignment basis, by explicitly providing alternate values
