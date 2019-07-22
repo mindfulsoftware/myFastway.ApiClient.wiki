@@ -4,7 +4,7 @@ When consigning, a default **PickupTypeId** and **PickupDetails** property are a
 
 ```json
 {
-  "pickupTypeId": 0,
+  "pickupTypeId": 1,
   "pickupDetails": {
       "preferredPickupDate": "yyyy-MM-ddTHH:mm:ss",
       "preferredPickupCycleId" : 0
