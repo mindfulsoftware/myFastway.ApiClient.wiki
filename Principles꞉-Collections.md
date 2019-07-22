@@ -13,4 +13,4 @@ When consigning, a collection object is automatically added to your consignment 
 
 **preferredPickupDate** - This is the preferred collection date, defaulting to todays date
 
-**preferredPickupCycleId** - This is the preferred collection cylce, defaulting to NextCycle
+**preferredPickupCycleId** - This is the preferred [Pickup Cycle](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Cycles), defaulting to NextCycle
