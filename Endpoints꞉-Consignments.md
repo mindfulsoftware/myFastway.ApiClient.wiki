@@ -13,6 +13,7 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
 /api/consignments/{id}/reason/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
 /api/consignments/{id}/undelete | PUT|| restores a deleted consignment
+/api/consignments/{id}/pickup-details | POST || updates the collection details for a given id
 
 ## Objects
 ### Create Consignment with New Contact (receiver) Request
@@ -427,3 +428,21 @@ Deletes a consignment for the given reason (see below)
 ### Undelete
 #### /api/consignments/{id}/undelete
 Restores a deleted consignment
+
+### Pickup Details
+#### /api/consignments/{id}/pickup-details
+
+#### Request Object
+```json
+{
+  "preferredPickupDate": "yyyy-MM-ddTHH:mm:ss",
+  "preferredPickupCycleId": 1,
+  "fromInstructionsPublic" : "pickup instructions"
+}
+```
+
+#### Reponse
+Returns Status Code 200 (OK)
+
+Please see [Collections](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Collections) for further information
+
