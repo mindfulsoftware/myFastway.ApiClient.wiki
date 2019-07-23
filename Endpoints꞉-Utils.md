@@ -24,7 +24,11 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-### Collection-Dates
+### Collection Dates
+#### /api/utils/rf/{rf}/collection-dates/from/{from} 
+
+The format for the **from** query params is YYYYMMDD
+
 Returns an array of dates that are available for consignment collection.
 
 ```json
