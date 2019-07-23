@@ -3,7 +3,7 @@
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|:-----------
 /api/utils/calc-cubic | POST|| returns cubic weight for given dimensions
-
+/api/utils/rf/{rf}/collection-dates/from/{from} | GET || returns available dates for collection from a given RF
 
 ### Calc-cubic
 #### Request Object
@@ -23,3 +23,16 @@ Endpoint  | Verb | Paging | Description
   }
 }
 ```
+
+### Collection-Dates
+Returns an array of dates that are available for consignment collection.
+
+```json
+{
+  "data": {
+    "dates": []
+  }
+}
+```
+
+
