@@ -26,7 +26,7 @@ Endpoint  | Verb | Paging | Description
 
 ## [Quick Start](#quick-start)
 ### Minimum Information Required to Consign
-The following is the minimum amount of information required to create a consignment. All fields below are mandatory
+The following is the minimum amount of information required to create a consignment. All fields below are mandatory.  The supplied address must conform to the [Address Validation](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Addresses) process
 
 #### Consigning a parcel
 
