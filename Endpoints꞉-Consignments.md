@@ -28,16 +28,12 @@ This request will create a consignment using the Contact information provided. T
     "PhoneNumber": "",
     "Email": "",
     "Address": {
-      "AddressId": 0,
       "StreetAddress": "",
       "AdditionalDetails": "",
       "Locality": "",
       "StateOrProvince": "",
       "PostalCode": "",
-      "Country": "",
-      "Lat": 0,
-      "Lng": 0,
-      "Hash": ""
+      "Country": ""
     }
   },
   "Items": [
