@@ -16,7 +16,7 @@ Endpoint  | GET | POST | PUT | DELETE | Other
 [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Contacts) | X | X | X | X | search
 [My-Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-My-Items) | X | X | X | X | 
 [Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Track) | X |||| 
-[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Utils)||||| calc-cubic
+[Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Utils)| X | X ||| calc-cubic
 
 ## Endpoint Versioning
 The api supports the following versioning methods
