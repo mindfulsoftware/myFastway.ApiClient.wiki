@@ -11,17 +11,17 @@
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/consignments | GET|Y| returns all consignments
-/api/consignments/{id} | GET|| returns consignment for a given Id
-/api/consignments?from={from}&to={to} | GET|Y| returns consignments for a given date range
-/api/consignments/{id}/labels | GET|| returns all labels for a given consignment
-/api/consignments/{id}/labels/{label} | GET|| returns a label for a given consignment
-/api/consignments/pending | GET|| returns pending consignments
-/api/consignments/quote | POST|| returns quote
-/api/consignments | POST|| create new consignments
+/api/consignments/\{id\} | GET|| returns consignment for a given Id
+[/api/consignments?from=\{from\}&to=\{to\}](#get-by-date-range) | GET|Y| returns consignments for a given date range
+[/api/consignments/\{id\}/labels](#labels) | GET|| returns all labels for a given consignment
+/api/consignments/\{id\}/labels/\{label\} | GET|| returns a label for a given consignment
+[/api/consignments/pending](#pending) | GET|| returns pending consignments
+[/api/consignments/quote](#quote) | POST|| returns quote
+[/api/consignments](#consign) | POST|| create new consignments
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
-/api/consignments/{id}/reason/{deleteReasonId} | DELETE|| deletes a consignment with a given reason
-/api/consignments/{id}/undelete | PUT|| restores a deleted consignment
-/api/consignments/{id}/pickup-details | POST || updates the collection details for a given id
+[/api/consignments/\{id}/reason/\{deleteReasonId}](#delete) | DELETE|| deletes a consignment with a given reason
+[/api/consignments/\{id\}/undelete](#undelete) | PUT|| restores a deleted consignment
+[/api/consignments/\{id\}/pickup-details](#pickup-details) | POST || updates the collection details for a given id
 
 
 ## [Quick Start](#quick-start)
@@ -392,8 +392,8 @@ S|Satchel
 
 **externalRef2** (length: 100) reference field which can be used to link consignments to external systems
 
-### Get By Date Range
-#### /api/consignments?from={from}&to={to}
+### [Get By Date Range](#get-by-date-range)
+#### /api/consignments?from=\{from\}&to=\{to\}
 
 The format for the from and to query params is YYYYMMDD, e.g. for consignments between the 1st and 3rd of August 2018, the query string would be _/api/consignments?from=20180801&to=20180603_
 
@@ -422,9 +422,9 @@ The format for the from and to query params is YYYYMMDD, e.g. for consignments b
   ]
 }
 ```
-### Labels
-#### /api/consignments/{id}/labels?pageSize={pageSize}
-#### /api/consignments/{id}/labels/{label}?pageSize={pageSize}
+### [Labels](#labels)
+#### /api/consignments/\{id\}/labels?pageSize=\{pageSize\}
+#### /api/consignments/\{id\}/labels/\{label\}?pageSize=\{pageSize\}
 
 #### Request parameters
 * pageSize=A4 (default) - page size will be A4 with 4 labels per page
@@ -434,7 +434,7 @@ Getting labels returns a byte array of a pdf file containing the labels
 
 _Note:  By default, only labels without scanning events will be available for download i.e. once a courier has interacted with a parcel, the label is no longer available for download._
 
-### Pending
+### [Pending](#pending)
 #### /api/consignments/pending 
 Returns newly created consignments that are yet to have any scanning events (courier interaction) associated with them
 #### Response Object
@@ -462,7 +462,7 @@ Returns newly created consignments that are yet to have any scanning events (cou
   ]
 }
 ```
-### Quote
+### [Quote](#quote)
 #### /api/consignments/quote
 
 #### Request Object
@@ -497,9 +497,9 @@ The quote end point accepts a consignment object in one of the shapes provided a
 **items.productType** The type of product being quoted on.  This is either **labels** (which includes labels and satchels) or **service** which is a mandatory service associated with item e.g. an on-forward / rural service
 
 
-### Consign
+### [Consign](#consign)
 #### Request Object
-The consign end point accepts a consignment object in one of the shapes provided above.
+The consign end point accepts a [Request Object](#request-objects)
 #### Response Object
 ```json
 {
@@ -508,8 +508,8 @@ The consign end point accepts a consignment object in one of the shapes provided
   }
 }
 ```
-### Delete
-#### /api/consignments/{id}/reason/{deleteReasonId}
+### [Delete](#delete)
+#### /api/consignments/\{id\}/reason/\{deleteReasonId\}
 
 Deletes a consignment for the given reason (see below)
 
@@ -517,7 +517,7 @@ Deletes a consignment for the given reason (see below)
 
 
 
-### Deleted Reasons
+### [Deleted Reasons](#deleted-reasons)
 #### Response Object
 ```json
 {
@@ -533,12 +533,12 @@ Deletes a consignment for the given reason (see below)
   ]
 }
 ```
-### Undelete
-#### /api/consignments/{id}/undelete
+### [Undelete](#undelete)
+#### /api/consignments/\{id\}/undelete
 Restores a deleted consignment
 
-### Pickup Details
-#### /api/consignments/{id}/pickup-details
+### [Pickup Details](#pickup-details)
+#### /api/consignments/\{id\}/pickup-details
 
 #### Request Object
 ```json
