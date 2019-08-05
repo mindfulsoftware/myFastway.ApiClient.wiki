@@ -3,8 +3,10 @@
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/accounts/available | GET|Y| returns all available transactions
+/api/accounts/available/{Id} | GET|| returns a transaction for a given Id
 /api/accounts/available/balance | GET|| returns the available balance
 /api/accounts/pending| GET|Y| returns all pending transactions
+/api/accounts/pending/{Id} | GET|| returns a transaction for a given Id
 /api/accounts/pending/balance | GET|| returns the pending balance
 
 
