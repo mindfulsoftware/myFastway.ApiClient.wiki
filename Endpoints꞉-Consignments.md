@@ -1,3 +1,11 @@
+## Contents
+
+1. [Quick Start](#quick-start)
+1. [Request Objects](#request-objects)
+1. [Response Object](#response-object)
+
+
+
 ## Endpoints
 
 Endpoint  | Verb | Paging | Description
@@ -15,7 +23,110 @@ Endpoint  | Verb | Paging | Description
 /api/consignments/{id}/undelete | PUT|| restores a deleted consignment
 /api/consignments/{id}/pickup-details | POST || updates the collection details for a given id
 
-## Objects
+
+## [Quick Start](#quick-start)
+### Minimum Information Required to Consign
+The following is the minimum amount of information required to create a consignment. All fields below are mandatory
+
+#### Consigning a parcel
+
+
+```json
+{
+  "To": {
+    "ContactName": "",
+    "PhoneNumber": "",
+    "Email": "",
+    "Address": {
+      "StreetAddress": "",
+      "Locality": "",
+      "StateOrProvince": "",
+      "PostalCode": "",
+      "Country": ""
+    }
+  },
+  "Items": [
+    {
+      "Quantity": 0,
+      "Reference": "",
+      "PackageType": "P",
+      "WeightDead": 0,
+      "WeightCubic": 0,
+      "Length": 0,
+      "Width": 0,
+      "Height": 0
+    }
+  ]
+}
+```
+
+
+#### Consigning a satchel
+
+
+```json
+{
+  "To": {
+    "ContactName": "",
+    "PhoneNumber": "",
+    "Email": "",
+    "Address": {
+      "StreetAddress": "",
+      "Locality": "",
+      "StateOrProvince": "",
+      "PostalCode": "",
+      "Country": ""
+    }
+  },
+  "Items": [
+    {
+      "Quantity": 0,
+      "PackageType": "S",
+      "SatchelSize": "A4"
+    }
+  ]
+}
+```
+
+#### Consigning both a parcel and satchel
+
+
+```json
+{
+  "To": {
+    "ContactName": "",
+    "PhoneNumber": "",
+    "Email": "",
+    "Address": {
+      "StreetAddress": "",
+      "Locality": "",
+      "StateOrProvince": "",
+      "PostalCode": "",
+      "Country": ""
+    }
+  },
+  "Items": [
+    {
+      "Quantity": 0,
+      "Reference": "",
+      "PackageType": "P",
+      "WeightDead": 0,
+      "WeightCubic": 0,
+      "Length": 0,
+      "Width": 0,
+      "Height": 0
+    },
+    {
+      "Quantity": 0,
+      "PackageType": "S",
+      "SatchelSize": "A4"
+    }
+  ]
+}
+```
+
+
+## [Request Objects](#request-objects)
 ### Create Consignment with New Contact (receiver) Request
 This request will create a consignment using the Contact information provided. This contact will be saved to your address book if _"Automatically save new contacts to address book"_ has been selected under Options | Consignments (website)
 
@@ -161,10 +272,11 @@ To add a 'Leave at door' Service to a consignment the object would be
 Please see [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services) to see the available options (note: these may have to be set up by your Regional Franchise in advance)
 
 
+## [Response Object](#response-object)
 
-### Get Consignment By Id
-#### /api/consignments/{id}
-#### Response Object
+The following is the repsonse object returned from **/api/consignments/\{id}**
+
+
 ```json
 {
   "data": {
