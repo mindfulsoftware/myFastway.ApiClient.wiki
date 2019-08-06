@@ -4,7 +4,7 @@ Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/contacts | GET|Y| returns all contacts
 /api/contacts/{Id} | GET|| returns contact for a given Id
-/api/contacts/search/{term} | GET|Y| searches contacts for a given term
+
 /api/contacts | POST|| create new Contact
 /api/contacts | PUT|| updates existing Contact
 /api/contacts/{contactId} | DELETE|| deletes a contact for a given Id
