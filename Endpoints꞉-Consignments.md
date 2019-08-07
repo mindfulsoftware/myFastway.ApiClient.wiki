@@ -363,26 +363,11 @@ The following is the repsonse object returned from **/api/consignments/\{id}**
 }
 ```
 
-**items.satchelSize** (length: 2)  
-
-Size|Description|Notes
-:--|:-----------|:--
-A2|(42.0 x 59.4cm)|
-A3|(29.7 x 42.0cm)|
-A4|(21.0 x 29.7cm)|
-A5|(14.8 x 21.0cm)|
-DL|(9.9cm x 21.0cm)| NZ only
-
+**items.satchelSize** (length: 2) These [Satchel Sizes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Satchel-Sizes) are available
 
 **items.weightCubic** - (read only) The calculated cubic weight of the package from the length, width and height dimensions
 
-**items.packageType** (length: 1) 
-
-Type|Description
-:--|:-----------
-P|Package
-S|Satchel
-
+**items.packageType** (length: 1) These [Package Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Package-Types) are available
 
 **instructionsPublic** (length: 500) Special Instructions, which a printed on the label. Note: Only the first 150 characters will be printed on the label
 
