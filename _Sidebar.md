@@ -21,6 +21,7 @@
     * [Error Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Error-Codes)
     * [Franchise Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Franchise-Codes)
     * [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
+    * [Package Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Package-Types)
     * [Pickup Cycles](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Cycles)
     * [Pickup Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Types)
     * [Satchel Sizes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Satchel-Sizes)
