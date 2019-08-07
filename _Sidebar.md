@@ -23,6 +23,7 @@
     * [Services](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Services)
     * [Pickup Cycles](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Cycles)
     * [Pickup Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Pickup-Types)
+    * [Satchel Sizes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Satchel-Sizes)
     * [Scan Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Codes)
     * [Scan Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Types)
 
