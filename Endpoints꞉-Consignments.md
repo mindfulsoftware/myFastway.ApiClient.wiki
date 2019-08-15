@@ -240,7 +240,7 @@ A previously saved 'My Item' maybe been used by providing a **myItemId**
   "ExternalRef2": ""
 }
 ```
-### Create Consignment with Optional Services
+### [Create Consignment with Optional Services](#optional-services)
 Opt-In Services can be added to a Consignment Request object via the Services property (Array).  Each Service is added to the array as object containing the Service Code and the Service Item code.
 
 ```json
