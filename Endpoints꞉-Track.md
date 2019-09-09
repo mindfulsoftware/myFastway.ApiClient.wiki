@@ -22,3 +22,9 @@ Endpoint  | Verb | Paging | Description
   ]
 }
 ```
+See [Scan Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Codes) for typically Codes and Descriptions returned
+
+
+
+
+
