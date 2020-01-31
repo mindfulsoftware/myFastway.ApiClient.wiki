@@ -4,8 +4,6 @@
 1. [Request Objects](#request-objects)
 1. [Response Object](#response-object)
 
-
-
 ## Endpoints
 
 ### Address Endpoints
@@ -67,9 +65,6 @@ The following is the minimum amount of information required to create a shipment
   ]
 }
 ```
-
-
-
 
 #### Shipping a Parcel
 
