@@ -31,7 +31,7 @@ Endpoint  | Verb | Paging | Description
 /api/internationals/shipments/quote | PUT || returns quotation
 
 ## [Quick Start](#quick-start)
-### Minimum Information Required to ship Internationally
+### Minimum Information Required to ship internationally
 The following is the minimum amount of information required to create a shipment. All fields below are mandatory. 
 
 #### Shipping a Document
