@@ -60,6 +60,7 @@ The following is the minimum amount of information required to create a shipment
   "attachments": [
     {
       "fileName": "",
+      "fileTypeId": "",
       "contents": ""
     }
   ]
@@ -96,6 +97,7 @@ The following is the minimum amount of information required to create a shipment
   "attachments": [
     {
       "fileName": "",
+      "fileTypeId": "",
       "contents": ""
     }
   ]
@@ -124,6 +126,7 @@ This request will use a previously saved contact using the **ContactId** provide
   "attachments": [
     {
       "fileName": "",
+      "fileTypeId": "",
       "contents": ""
     }
   ]
