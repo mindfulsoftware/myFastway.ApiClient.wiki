@@ -69,6 +69,8 @@ The following is the minimum amount of information required to create a shipment
 ```
 
 
+
+
 #### Shipping a Parcel
 
 ```json
