@@ -101,3 +101,32 @@ The following is the minimum amount of information required to create a shipment
   ]
 }
 ```
+
+## [Request Objects](#request-objects)
+
+
+### Create Shipment with known Consignee Request
+This request will use a previously saved contact using the **ContactId** provided
+```json
+{
+  "to": {
+    "contactId": 0,
+  },
+  "productType": "PPX",
+  "numberOfPieces": 1,
+  "length": 1,
+  "width": 1,
+  "height": 1,
+  "unit": "CM",
+  "totalWeight": "1.00",
+  "descriptionOfGoods": "",
+  "declaredValue": "1.00",
+  "attachments": [
+    {
+      "fileName": "",
+      "contents": ""
+    }
+  ]
+}
+```
+
