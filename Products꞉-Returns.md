@@ -15,7 +15,6 @@ Fields not required:
 {
   "conTypeId": 4,    
   "returningLabel": "AA0000000001"
-  ... 
 }
 ```
 
