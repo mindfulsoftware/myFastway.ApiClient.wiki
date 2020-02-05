@@ -1,7 +1,7 @@
 ## Summary
 Returns consignments are used to return an existing package or satchel back to originating address.  **As a returning reference label must be supplied, you can only return a single item at a time**
 
-## Consigning - Additional Properties 
+## Consigning - Additional properties 
 In addition to the standard requirements when creating a [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments), the following Returns options must be included:
 
 1. A **[ConTypeId](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Consignment-Types)** property is required to be set to **4**
