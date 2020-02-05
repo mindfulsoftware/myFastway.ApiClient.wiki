@@ -18,7 +18,7 @@ Fields not required:
 }
 ```
 
-## Returning Packages - Changing the weight, dimensions and item Reference
+## Returning Packages - Changing the weight, dimensions and item reference
 By supplying new weights, dimensions and item reference to the model, the original values can be overridden
 
 ```json
@@ -38,7 +38,7 @@ By supplying new weights, dimensions and item reference to the model, the origin
 }
 ```
 
-## Returning Satchels - Changing the size and item Reference
+## Returning Satchels - Changing the size and item reference
 By supplying a new size and item reference to the model, the original values can be overridden
 
 ```json
