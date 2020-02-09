@@ -25,7 +25,8 @@ Endpoint  | Verb | Paging | Description
 /api/internationals/shipments | GET| Y | returns all international shipments
 /api/internationals/shipments | POST|| creates shipment
 /api/internationals/shipments/\{id\} | GET|| returns shipment for a given Id
-/api/internationals/shipments/\{id\}/files/file-types/{fileTypeId} | GET|| returns given file type for shipment
+/api/internationals/shipments/\{id\}/files| GET|| returns all files (meta-data only) for a given shipment
+/api/internationals/shipments/\{id\}/files/{fileId} | GET|| returns given file and content for a given shipment
 /api/internationals/shipments/\{id\} | DELETE|| Deletes shipment for a given Id
 /api/internationals/shipments?from=\{from\}&to=\{to\} | GET|Y| returns shipments for a given date range
 /api/internationals/shipments/quote | PUT || returns quotation
