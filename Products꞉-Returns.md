@@ -1,6 +1,8 @@
 ## Summary
 Returns consignments are used to return an existing package or satchel back to originating address.  **As a returning reference label must be supplied, you can only return a single item at a time**
 
+[Optional Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments#optional-services) can also be added to a Return using the same array of values.
+
 ## Consigning - Additional properties 
 In addition to the standard requirements when creating a [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments), the following Returns options must be included:
 
@@ -34,7 +36,9 @@ By supplying new weights, dimensions and item reference to the model, the origin
           "Width": 0,
           "Height": 0
        }
-    ]
+    ],
+  "InstructionsPublic": "",
+  "InstructionsPrivate": ""
 }
 ```
 
@@ -50,7 +54,9 @@ By supplying a new size and item reference to the model, the original values can
           "Reference": "",
           "SatchelSize": "A4"
        }
-    ]
+    ],
+  "InstructionsPublic": "",
+  "InstructionsPrivate": ""
 }
 ```
 
