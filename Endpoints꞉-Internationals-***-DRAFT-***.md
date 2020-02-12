@@ -15,7 +15,7 @@ Endpoint  | Verb | Paging | Description
 /api/internationals/addresses/countries/\{countryCode\}/cities | GET| Y | returns cities for given country
 /api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\} | GET|| returns cities for given country
 /api/internationals/addresses/countries/\{countryCode\}/states | GET|| returns states for given country
-/api/internationals/addresses/validate | POST|| validates consignee address
+[/api/internationals/addresses/validate](#address-validation) | POST|| validates consignee address
 
 
 ### Shipment Endpoints
@@ -133,4 +133,23 @@ This request will use a previously saved contact using the **ContactId** provide
   ]
 }
 ```
+
+## [Address Validation](#address-validation)
+#### /api/internationals/addresses/validate
+International address validation is less restrictive than domestic, not requiring geo-coordinates focusing more on the Country, City and PostalCode values.  To Validate an address, POST the model below
+
+```json
+{
+    "addressLine1": "",
+    "addressLine2": "",
+    "addressLine3": "",
+    "city": "",
+    "postalCode": "",
+    "country": "",
+}
+```
+
+**country** (length: 2) The country code returned from /api/internationals/addresses/countries
+
+A successful validation will return an HttpStatusCode (200 OK), a failed validation will return a HttpStatusCode (400  BadRequest) with an array of [Error Response Objects](/mindfulsoftware/myFastway.ApiClient/wiki/home###error-response-object)
 
