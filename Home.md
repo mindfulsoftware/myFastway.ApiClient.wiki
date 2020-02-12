@@ -68,7 +68,7 @@ or an array (for multiple results)
 }
 ```
 
-## [Response Error Object](#response-error-object)
+## [Error Response Object](#error-response-object)
 In cases where a bad request is returned, an error object will provide further detail
 
 
