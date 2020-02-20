@@ -85,3 +85,28 @@ Selecting _Request token_, then _Use Token_ will embed a bearer authorization he
 ## Using Postman (form encoded)
 
 ![postman oauth2](https://identity.fastway.org/images/wiki/postman-oauth2-form-enc.png)
+
+## [Using the (bearer) token](#using-the-bearer-token)
+Once a token is returned, it needs to be added to each request header, this can be done a number of ways using debugging tools below, but ultimately each request issued to the API should have an Authorization header:
+
+**Authorization: bearer _[your token]_**
+
+
+### Using OAuth2 in postman
+Within Authorization, select 'OAuth2' and click 'Get New Access Token' you will be prompted with a 'Get New Token' dialog (see above).  Upon retreiving a token, it will automatically be set in the header
+
+![postman bearer token](https://identity.fastway.org/images/wiki/token-postman-1.png)
+
+### Setting bearer token in postman
+Within Authorization, select 'Bearer' and populate the bearer dialog with your token, it will automatically be set in the header
+
+![postman oauth2 token](https://identity.fastway.org/images/wiki/token-postman-2.png)
+
+### Manually setting the header in fiddler
+Add a line to the header with **Authorization: bearer _[your token]_**
+
+![fiddler-token](https://identity.fastway.org/images/wiki/token-fiddler.png)
+
+
+
+
