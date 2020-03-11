@@ -5,3 +5,41 @@ High Volume customers can be assigned a label range to draw from. Once a label r
 In addition to the standard requirements when creating a [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments), the following Assigned Label options must be included:
 
 1. An unused label number from the label Range provided
+
+### Consigning a Parcel
+ 
+
+```json
+{
+  "To": {
+    "ContactName": "",
+    "PhoneNumber": "",
+    "Email": "",
+    "Address": {
+      "StreetAddress": "",
+      "Locality": "",
+      "StateOrProvince": "",
+      "PostalCode": "",
+      "Country": ""
+    }
+  },
+  "Items": [
+    {
+      "Quantity": 1,
+      "Label": "MP0000000001",
+      "Reference": "",
+      "PackageType": "P",
+      "WeightDead": 0,
+      "WeightCubic": 0,
+      "Length": 0,
+      "Width": 0,
+      "Height": 0
+    }
+  ]
+}
+```
+
+### Consigning Restrictions
+When consigning with an assigned label, items can no longer be consolidated _(e.g. 4 x Parcels of 1 kg)_ as a label needs to be provided for each item.   **Each item must have the quantity set to 1**.
+
+Any labels that are provided outside the allocated range or have being previously used with return a Bad Request
