@@ -42,4 +42,10 @@ In addition to the standard requirements when creating a [Consignment](/mindfuls
 ### Consigning Restrictions
 When consigning with an assigned label, items can no longer be consolidated _(e.g. 4 x Parcels of 1 kg)_ as a label needs to be provided for each item.   **Each item must have the quantity set to 1**.
 
-Any labels that are provided outside the allocated range or have being previously used with return a Bad Request
+Errors will be returned for:
+
+1. Consigning without a label assigned.
+2. A label assigned outside the allocated range.
+3. A label assigned which has been previously used.
+
+
