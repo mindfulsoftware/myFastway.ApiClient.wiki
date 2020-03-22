@@ -4,7 +4,7 @@ Returns consignments are used to return an existing package or satchel back to o
 [Optional Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments#create-consignment-with-optional-services) can also be added to a Return using the same array of values.
 
 ## Consigning - Additional properties 
-In addition to the standard requirements when creating a [Consignment](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments), the following Returns options must be included:
+The minimum amount of information required to return a label is:
 
 1. A **[ConTypeId](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Consignment-Types)** property is required to be set to **4**
 2. A **returningLabel** property, containing the label number of the original consignment
