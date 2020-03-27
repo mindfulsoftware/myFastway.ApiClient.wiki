@@ -20,6 +20,7 @@ Code Prefix | Description
 :-----|:-----
 CON_PKG | Package type invalid
 CON_SAT | Invalid Satchel Size
+CON_SAT_MIX | Cannot mix 300gm satchels with other satchels and parcels
 CON_RTN_LABEL | A Label must be provided for a returns consignment
 CON_COL_DATE | The requested collection date is invalid or not available
 FIN_CR_LOW | Insufficient funds to complete transaction
