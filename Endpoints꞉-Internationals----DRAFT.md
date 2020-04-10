@@ -131,7 +131,7 @@ The following is the minimum amount of information required to create a shipment
 
 **productType** One of the available [Shipment Product Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-Product-Types)
 
-**attachments.fileTypeId** One of the available [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipping-File-Types)
+**attachments.fileTypeId** One of the available [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-File-Types)
 
 
 ## [Shipment Endpoints](#shipment-endpoints)
