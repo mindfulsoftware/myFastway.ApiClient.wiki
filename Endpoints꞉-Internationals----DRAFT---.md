@@ -1,6 +1,7 @@
 ## Contents
 
-1. [Quick Start](#quick-start)
+1. [Prerequisites](#prerequisites)
+2. [Quick Start](#quick-start)
 1. [Request Objects](#request-objects)
 1. [Response Object](#response-object)
 
@@ -10,8 +11,8 @@
 
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
-/api/internationals/addresses/countries | GET|| returns all countries
-/api/internationals/addresses/countries/\{countryCode\}| GET|| returns country by code
+[/api/internationals/addresses/countries](#countries) | GET|| returns all countries
+[/api/internationals/addresses/countries/\{countryCode\}](#countries)| GET|| returns country by code
 /api/internationals/addresses/countries/\{countryCode\}/cities | GET| Y | returns cities for given country
 /api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\} | GET|| returns cities for given country
 /api/internationals/addresses/countries/\{countryCode\}/states | GET|| returns states for given country
@@ -31,7 +32,30 @@ Endpoint  | Verb | Paging | Description
 /api/internationals/shipments?from=\{from\}&to=\{to\} | GET|Y| returns shipments for a given date range
 /api/internationals/shipments/quote | PUT || returns quotation
 
+
+## [Prerequisites](#prerequisites)
+### Aramex account setup
+If you have previously registered an account with Aramex, ensure your account details are configured in the myFastway portal (under Administration | Options) before sending a shipment.  This will ensure the correct rates are used.  
+
+![shipping account options](https://identity.fastway.org/images/wiki/myfastway-aramex-account-options.png)
+
 ## [Quick Start](#quick-start)
+### Recommended Approach
+The recommended approach to shipping is to validate the Consignee address first.  A given address only has to be validated once, once validated, subsequent shipments can miss this step.
+
+Using the international address endpoints to return the countries, cities and states (where applicable) will give the highest chance of successfully validating.
+
+1. Get all [Countries](#countries) (or specific country if code is known)
+2. Get all [Cities](#cities) for given country
+3. Get all [States](#states) for given country
+4. Populate address with Country, City and State provided
+5. Populate address with all other fields (AddressLine1, AddressLine2, AddressLine3 and PostalCode)
+6. [Validate Address](#address-validation)
+
+Once the Consignee address is validated, this object can then be used to create a shipment
+
+
+
 ### Minimum Information Required to ship internationally
 The following is the minimum amount of information required to create a shipment. All fields below are mandatory. 
 
@@ -105,6 +129,10 @@ The following is the minimum amount of information required to create a shipment
 }
 ```
 
+
+**attachments.fileTypeId** 
+
+
 ## [Request Objects](#request-objects)
 
 
@@ -134,7 +162,119 @@ This request will use a previously saved contact using the **ContactId** provide
 }
 ```
 
-## [Address Validation](#address-validation)
+## [Address Endpoints](#address-endpoints)
+
+### [Countries](#countries)
+#### /api/internationals/addresses/countries]
+#### /api/internationals/addresses/countries/\{countryCode\}
+Returns all Countries (or specific Country if countryCode supplied)
+
+##### Response Object
+```json
+{
+    "data": [
+        {
+            "code": "AR",
+            "name": "Argentina"
+        },
+        {
+            "code": "BR",
+            "name": "Brazil"
+        },
+        {
+            "code": "CA",
+            "name": "Canada"
+        },
+        {
+            "code": "FR",
+            "name": "France"
+        },
+        {
+            "code": "DE",
+            "name": "Germany"
+        },
+        ...
+    ]
+}
+```
+
+
+### [Cities](#cities)
+#### /api/internationals/addresses/countries/\{countryCode\}/cities&PageNumber=0
+#### /api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\}&PageNumber=0
+Returns all Cities for a given Country, the result set can be narrowed by providing a **startsWith** with a minimum of 2 characters
+
+##### Response Object
+```json
+{
+    "data": [
+        "Aarons Pass",
+        "Abba River",
+        "Abbey",
+        "Abbeyard",
+        "Abbeywood",
+        "Abbotsbury",
+        "Abbotsford",
+        "Abbotsham",
+        "Abeckett Street",
+        "Abels Bay",
+        "Abercorn",
+        "Abercrombie",
+        ...
+    ]
+}
+```
+
+
+### [States](#states)
+#### /api/internationals/addresses/countries/\{countryCode\}/states
+Returns all States for a given Country.  Note: Not all Countries will have States and this field can be often ommitted.
+
+
+##### Response Object
+```json
+{
+    "data": [
+        {
+            "code": "AC",
+            "name": "ACT"
+        },
+        {
+            "code": "NS",
+            "name": "New South Wales"
+        },
+        {
+            "code": "NT",
+            "name": "Northern Territory"
+        },
+        {
+            "code": "QL",
+            "name": "Queensland"
+        },
+        {
+            "code": "SA",
+            "name": "South Australia"
+        },
+        {
+            "code": "TA",
+            "name": "Tasmania"
+        },
+        {
+            "code": "VI",
+            "name": "VICTORIA"
+        },
+        {
+            "code": "WA",
+            "name": "Western Australia"
+        }
+    ]
+}
+```
+
+
+
+
+### [Address Validation](#address-validation)
 #### /api/internationals/addresses/validate
 International address validation is less restrictive than domestic, not requiring geo-coordinates focusing more on the Country, City and PostalCode values.  To Validate an address, POST the model below
 
@@ -145,6 +285,7 @@ International address validation is less restrictive than domestic, not requirin
     "addressLine3": "",
     "city": "",
     "postalCode": "",
+    "state": "",
     "country": "",
 }
 ```
