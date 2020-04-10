@@ -2,8 +2,8 @@
 
 1. [Prerequisites](#prerequisites)
 2. [Quick Start](#quick-start)
-1. [Request Objects](#request-objects)
-1. [Response Object](#response-object)
+3. [Address Endpoints](#address-endpoints)
+4. [Shipment Endpoints](#shipment-endpoints)
 
 ## Endpoints
 
