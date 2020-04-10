@@ -13,8 +13,8 @@ Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 [/api/internationals/addresses/countries](#countries) | GET|| returns all countries
 [/api/internationals/addresses/countries/\{countryCode\}](#countries)| GET|| returns country by code
-/api/internationals/addresses/countries/\{countryCode\}/cities | GET| Y | returns cities for given country
-/api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\} | GET|| returns cities for given country
+[/api/internationals/addresses/countries/\{countryCode\}/cities](#cities) | GET| Y | returns cities for given country
+[/api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\}](#cities) | GET|| returns cities for given country
 /api/internationals/addresses/countries/\{countryCode\}/states | GET|| returns states for given country
 [/api/internationals/addresses/validate](#address-validation) | POST|| validates consignee address
 
@@ -130,6 +130,7 @@ The following is the minimum amount of information required to create a shipment
 ```
 
 **productType** One of the available [Shipment Product Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-Product-Types)
+
 **attachments.fileTypeId** One of the available [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipping-File-Types)
 
 
