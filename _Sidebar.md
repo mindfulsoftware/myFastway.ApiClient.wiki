@@ -27,4 +27,5 @@
     * [Satchel Sizes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Satchel-Sizes)
     * [Scan Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Codes)
     * [Scan Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Scan-Types)
-    * [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipping-File-Types)
+    * [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-File-Types)
+    * [Shipment Product Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-Product-Types)
