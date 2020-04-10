@@ -15,7 +15,7 @@ Endpoint  | Verb | Paging | Description
 [/api/internationals/addresses/countries/\{countryCode\}](#countries)| GET|| returns country by code
 [/api/internationals/addresses/countries/\{countryCode\}/cities](#cities) | GET| Y | returns cities for given country
 [/api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\}](#cities) | GET|| returns cities for given country
-/api/internationals/addresses/countries/\{countryCode\}/states | GET|| returns states for given country
+[/api/internationals/addresses/countries/\{countryCode\}/states](#states) | GET|| returns states for given country
 [/api/internationals/addresses/validate](#address-validation) | POST|| validates consignee address
 
 
