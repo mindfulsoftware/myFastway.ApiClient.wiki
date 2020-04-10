@@ -74,21 +74,14 @@ The following is the minimum amount of information required to create a shipment
       "addressLine3": "",
       "city": "",
       "postalCode": "",
-      "country": "",
+      "country": ""
     }
   },
   "productType": "PDX",
   "numberOfPieces": 1,
-  "totalWeight": "1.00",
+  "actualWeight": "1.00",
   "descriptionOfGoods": "",
-  "declaredValue": "1.00",
-  "attachments": [
-    {
-      "fileName": "",
-      "fileTypeId": "",
-      "contents": ""
-    }
-  ]
+  "declaredValue": "1.00"
 }
 ```
 
@@ -107,7 +100,7 @@ The following is the minimum amount of information required to create a shipment
       "addressLine3": "",
       "city": "",
       "postalCode": "",
-      "country": "",
+      "country": ""
     }
   },
   "productType": "PPX",
@@ -116,16 +109,9 @@ The following is the minimum amount of information required to create a shipment
   "width": 1,
   "height": 1,
   "unit": "CM",
-  "totalWeight": "1.00",
+  "actualWeight": "1.00",
   "descriptionOfGoods": "",
-  "declaredValue": "1.00",
-  "attachments": [
-    {
-      "fileName": "",
-      "fileTypeId": "",
-      "contents": ""
-    }
-  ]
+  "declaredValue": "1.00"
 }
 ```
 
@@ -286,21 +272,14 @@ Note: It is recommended that all new address are [validated](#address-validation
       "addressLine3": "",
       "city": "",
       "postalCode": "",
-      "country": "",
+      "country": ""
     }
   },
   "productType": "PDX",
   "numberOfPieces": 1,
-  "totalWeight": "1.00",
+  "actualWeight": "1.00",
   "descriptionOfGoods": "",
-  "declaredValue": "1.00",
-  "attachments": [
-    {
-      "fileName": "",
-      "fileTypeId": "",
-      "contents": ""
-    }
-  ]
+  "declaredValue": "1.00"
 }
 ```
 
@@ -312,7 +291,7 @@ This request will use a previously saved contact using the **ContactId** provide
 ```json
 {
   "to": {
-    "contactId": 0,
+    "contactId": 0
   },
   "productType": "PPX",
   "numberOfPieces": 1,
@@ -320,16 +299,9 @@ This request will use a previously saved contact using the **ContactId** provide
   "width": 1,
   "height": 1,
   "unit": "CM",
-  "totalWeight": "1.00",
+  "actualWeight": "1.00",
   "descriptionOfGoods": "",
-  "declaredValue": "1.00",
-  "attachments": [
-    {
-      "fileName": "",
-      "fileTypeId": "",
-      "contents": ""
-    }
-  ]
+  "declaredValue": "1.00"
 }
 ```
 
