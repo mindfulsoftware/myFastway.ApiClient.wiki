@@ -133,7 +133,7 @@ The following is the minimum amount of information required to create a shipment
 **attachments.fileTypeId** 
 
 
-## [Request Objects](#request-objects)
+## [Shipment Endpoints](#shipment-endpoints)
 
 
 ### Create Shipment with known Consignee Request
