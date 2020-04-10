@@ -24,7 +24,7 @@ Endpoint  | Verb | Paging | Description
 Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/internationals/shipments | GET| Y | returns all international shipments
-/api/internationals/shipments | POST|| creates shipment
+[/api/internationals/shipments](#create-shipment) | POST|| creates shipment
 /api/internationals/shipments/\{id\} | GET|| returns shipment for a given Id
 /api/internationals/shipments/\{id\}/files| GET|| returns all files (meta-data only) for a given shipment
 /api/internationals/shipments/\{id\}/files/{fileId} | GET|| returns given file and content for a given shipment
@@ -133,35 +133,6 @@ The following is the minimum amount of information required to create a shipment
 
 **attachments.fileTypeId** One of the available [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-File-Types)
 
-
-## [Shipment Endpoints](#shipment-endpoints)
-
-
-### Create Shipment with known Consignee Request
-This request will use a previously saved contact using the **ContactId** provided
-```json
-{
-  "to": {
-    "contactId": 0,
-  },
-  "productType": "PPX",
-  "numberOfPieces": 1,
-  "length": 1,
-  "width": 1,
-  "height": 1,
-  "unit": "CM",
-  "totalWeight": "1.00",
-  "descriptionOfGoods": "",
-  "declaredValue": "1.00",
-  "attachments": [
-    {
-      "fileName": "",
-      "fileTypeId": "",
-      "contents": ""
-    }
-  ]
-}
-```
 
 ## [Address Endpoints](#address-endpoints)
 
@@ -294,4 +265,71 @@ International address validation is less restrictive than domestic, not requirin
 **country** (length: 2) The country code returned from /api/internationals/addresses/countries
 
 A successful validation will return an HttpStatusCode (200 OK), a failed validation will return a HttpStatusCode (400  BadRequest) with an array of [Error Response Objects](/mindfulsoftware/myFastway.ApiClient/wiki/home###error-response-object)
+
+
+## [Shipment Endpoints](#shipment-endpoints)
+### [Create Shipment](#create-shipment)
+
+#### With new Consignee
+Note: It is recommended that all new address are [validated](#address-validation) before attempting a shipment
+
+```json
+{
+  "to": {
+    "code": "",
+    "contactName": "",
+    "phoneNumber": "",
+    "email": "",
+    "address": {
+      "addressLine1": "",
+      "addressLine2": "",
+      "addressLine3": "",
+      "city": "",
+      "postalCode": "",
+      "country": "",
+    }
+  },
+  "productType": "PDX",
+  "numberOfPieces": 1,
+  "totalWeight": "1.00",
+  "descriptionOfGoods": "",
+  "declaredValue": "1.00",
+  "attachments": [
+    {
+      "fileName": "",
+      "fileTypeId": "",
+      "contents": ""
+    }
+  ]
+}
+```
+
+
+
+#### With known Consignee Request
+
+This request will use a previously saved contact using the **ContactId** provided
+```json
+{
+  "to": {
+    "contactId": 0,
+  },
+  "productType": "PPX",
+  "numberOfPieces": 1,
+  "length": 1,
+  "width": 1,
+  "height": 1,
+  "unit": "CM",
+  "totalWeight": "1.00",
+  "descriptionOfGoods": "",
+  "declaredValue": "1.00",
+  "attachments": [
+    {
+      "fileName": "",
+      "fileTypeId": "",
+      "contents": ""
+    }
+  ]
+}
+```
 
