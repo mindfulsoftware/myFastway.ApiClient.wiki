@@ -363,11 +363,17 @@ The following is the repsonse object returned from **/api/consignments/\{id}**
 }
 ```
 
+**items.packageType** (length: 1) These [Package Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Package-Types) are available
+
 **items.satchelSize** (length: 2) These [Satchel Sizes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Satchel-Sizes) are available
 
 **items.weightCubic** - (read only) The calculated cubic weight of the package from the length, width and height dimensions
 
-**items.packageType** (length: 1) These [Package Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Package-Types) are available
+**items.length** - The length of the parcel (cm)
+
+**items.width** - The width of the parcel (cm)
+
+**items.height** - The height of the parcel (cm)
 
 **instructionsPublic** (length: 500) Special Instructions, which a printed on the label. Note: Only the first 150 characters will be printed on the label
 
