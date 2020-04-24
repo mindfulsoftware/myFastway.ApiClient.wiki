@@ -25,7 +25,7 @@ Endpoint  | Verb | Paging | Description
 :-------- |--------|:------:|------------
 /api/internationals/shipments | GET| Y | returns all international shipments
 [/api/internationals/shipments](#create-shipment) | POST|| creates shipment
-/api/internationals/shipments/\{id\} | GET|| returns shipment for a given Id
+[/api/internationals/shipments/\{id\}](#get-shipment) | GET|| returns shipment for a given Id
 [/api/internationals/shipments/\{id\}/files](#get-shipment-files) | GET|| returns all files (meta-data only) for a given shipment
 [/api/internationals/shipments/\{id\}/files/\{fileId\}](#get-shipment-file)  | GET|| returns given file and content for a given shipment
 /api/internationals/shipments/\{id\} | DELETE|| Deletes shipment for a given Id
@@ -283,8 +283,6 @@ Note: It is recommended that all new address are [validated](#address-validation
 }
 ```
 
-
-
 #### With known Consignee Request
 
 This request will use a previously saved contact using the **ContactId** provided
@@ -302,6 +300,108 @@ This request will use a previously saved contact using the **ContactId** provide
   "actualWeight": "1.00",
   "descriptionOfGoods": "",
   "declaredValue": "1.00"
+}
+```
+
+### [Get Shipment By Id](#get-shipment)
+#### /api/internationals/shipments/\{id\}
+returns shipment object for given Id
+
+##### Response Object
+```json
+{
+    "data": {
+        "shipmentId": 0,
+        "from": {
+            "contactId": 0,
+            "code": "",
+            "businessName": "",
+            "contactName": "",
+            "phoneNumber": "",
+            "email": "",
+            "address": {
+                "addressLine1": "",
+                "addressLine2": "",
+                "addressLine3": "",
+                "city": "",
+                "addressId": 0,
+                "stateOrProvince": "",
+                "postalCode": "",
+                "country": "",
+                "hash": ",
+                "updatedOn": "0001-01-01T00:00:00",
+                "updatedBy": null
+            },
+            "version": null
+        },
+        "to": {
+            "contactId": 0,
+            "code": "",
+            "businessName": "",
+            "contactName": "",
+            "phoneNumber": "",
+            "email": "",
+            "address": {
+                "addressLine1": "",
+                "addressLine2": "",
+                "addressLine3": "",
+                "city": "",
+                "addressId": 0,
+                "stateOrProvince": "",
+                "postalCode": "",
+                "country": "",
+                "hash": "",
+                "updatedOn": "0001-01-01T00:00:00",
+                "updatedBy": null
+            },
+            "version": null
+        },
+        "label": "",
+        "hawb": "",
+        "descriptionOfGoods": "",
+        "packageType": "",
+        "length": 1.0,
+        "width": 1.0,
+        "height": 1.0,
+        "unit": "CM",
+        "numberOfPieces": 1,
+        "createdOn": "",
+        "actualWeight": 1.00,
+        "hasAttachments": true,
+        "customsValueCurrencyCode": "AUD",
+        "customsValueAmount": 1.00,
+        "expectedCurrencyCode": "AUD",
+        "expectedTotal": 1.00000,
+        "actualCurrencyCode": "",
+        "actualTotal": 0.000000,
+        "invoiceNo": 0,
+        "isDutiable": true,
+        "uriPart": "10795bad-a678-432c-b034-0cad07797a31",
+        "trackingItems": [
+            {
+                "updateDate": "2020-04-24T14:27:00",
+                "description": "Record created.",
+                "location": "Sydney, Australia",
+                "comments": ""
+            }
+        ],
+        "shipmentFiles": [
+            {
+                "shipmentId": 601,
+                "shipmentFileId": 1,
+                "fileTypeId": 2,
+                "fileName": "label.pdf",
+                "fileType": "Label"
+            },
+            {
+                "shipmentId": 601,
+                "shipmentFileId": 2,
+                "fileTypeId": 1,
+                "fileName": "CommercialInvoice.pdf",
+                "fileType": "Invoice"
+            }
+        ]
+    }
 }
 ```
 
