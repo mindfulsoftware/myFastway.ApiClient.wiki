@@ -328,7 +328,7 @@ returns shipment object for given Id
                 "stateOrProvince": "",
                 "postalCode": "",
                 "country": "",
-                "hash": ",
+                "hash": "",
                 "updatedOn": "0001-01-01T00:00:00",
                 "updatedBy": null
             },
