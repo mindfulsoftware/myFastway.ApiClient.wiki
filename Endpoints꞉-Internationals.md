@@ -332,7 +332,7 @@ returns all files for a given shipment, exluding the binary content.
 ```
 
 
-### [Shipment File](#get-shipment-files)
+### [Shipment File](#get-shipment-file)
 #### /api/internationals/shipments/\{id\}/files/\{fileId\}
 returns a specific file a given shipment, including the binary content.
 
