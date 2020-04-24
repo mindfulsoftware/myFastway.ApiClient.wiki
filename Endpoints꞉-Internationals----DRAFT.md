@@ -26,8 +26,8 @@ Endpoint  | Verb | Paging | Description
 /api/internationals/shipments | GET| Y | returns all international shipments
 [/api/internationals/shipments](#create-shipment) | POST|| creates shipment
 /api/internationals/shipments/\{id\} | GET|| returns shipment for a given Id
-/api/internationals/shipments/\{id\}/files| GET|| returns all files (meta-data only) for a given shipment
-/api/internationals/shipments/\{id\}/files/{fileId} | GET|| returns given file and content for a given shipment
+[/api/internationals/shipments/\{id\}/files](#get-shipment-files) | GET|| returns all files (meta-data only) for a given shipment
+[/api/internationals/shipments/\{id\}/files/\{fileId\}](#get-shipment-file)  | GET|| returns given file and content for a given shipment
 /api/internationals/shipments/\{id\} | DELETE|| Deletes shipment for a given Id
 /api/internationals/shipments?from=\{from\}&to=\{to\} | GET|Y| returns shipments for a given date range
 /api/internationals/shipments/quote | PUT || returns quotation
@@ -123,7 +123,7 @@ The following is the minimum amount of information required to create a shipment
 ## [Address Endpoints](#address-endpoints)
 
 ### [Countries](#countries)
-#### /api/internationals/addresses/countries]
+#### /api/internationals/addresses/countries
 #### /api/internationals/addresses/countries/\{countryCode\}
 Returns all Countries (or specific Country if countryCode supplied)
 
@@ -305,3 +305,47 @@ This request will use a previously saved contact using the **ContactId** provide
 }
 ```
 
+### [Shipment Files](#get-shipment-files)
+#### /api/internationals/shipments/\{id\}/files
+returns all files for a given shipment, exluding the binary content.
+
+##### Response Object
+```json
+{
+    "data": [
+        {
+            "shipmentId": 0,
+            "shipmentFileId": 1,
+            "fileTypeId": 2,
+            "fileName": "8200394882.pdf",
+            "fileType": "Label"
+        },
+        {
+            "shipmentId": 0,
+            "shipmentFileId": 2,
+            "fileTypeId": 1,
+            "fileName": "CommercialInvoice.pdf",
+            "fileType": "Invoice"
+        }
+    ]
+}
+```
+
+
+### [Shipment File](#get-shipment-files)
+#### /api/internationals/shipments/\{id\}/files/\{fileId\}
+returns a specific file a given shipment, including the binary content.
+
+##### Response Object
+```json
+{
+    "data": {
+        "shipmentId": 0,
+        "shipmentFileId": 2,
+        "fileTypeId": 1,
+        "fileName": "CommercialInvoice.pdf",
+        "fileType": "Invoice",
+        "content": "j5SH2md1cfqY+0O9Yn6TOui...",
+    }
+}
+```
