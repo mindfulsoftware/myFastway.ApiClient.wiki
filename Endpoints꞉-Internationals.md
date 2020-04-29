@@ -56,7 +56,7 @@ Once the Consignee address is validated, this object can then be used to create 
 
 
 
-### [Minimum Information Required to ship internationally](#minimum-info-to-ship)
+### Minimum Information Required to ship internationally
 The following is the minimum amount of information required to create a shipment. All fields below are mandatory. 
 
 #### Shipping a Document
@@ -462,7 +462,7 @@ The format for the from and to query params is YYYYMMDD, e.g. for consignments b
 ### [Get Quote](#get-quote) 
 #### /api/internationals/shipments/quote (PUT)
 
-Passing up the same model as required by the [minimum Information Required to ship internationally](#[Minimum Information Required to ship internationally](#minimum-info-to-ship)) will return the following response
+Passing up the same model as required by the [minimum information required to ship internationally](#minimum-information-required-to-ship-internationally) will return the following response
 
 ##### Response Object
 ```json
