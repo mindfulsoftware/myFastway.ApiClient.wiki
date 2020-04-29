@@ -29,8 +29,8 @@ Endpoint  | Verb | Paging | Description
 [/api/internationals/shipments/\{id\}/files](#get-shipment-files) | GET|| returns all files (meta-data only) for a given shipment
 [/api/internationals/shipments/\{id\}/files/\{fileId\}](#get-shipment-file)  | GET|| returns given file and content for a given shipment
 /api/internationals/shipments/\{id\} | DELETE|| Deletes shipment for a given Id
-/api/internationals/shipments?from=\{from\}&to=\{to\} | GET|Y| returns shipments for a given date range
-/api/internationals/shipments/quote | PUT || returns quotation
+[/api/internationals/shipments?from=\{from\}&to=\{to\}](#get-by-date-range) | GET|Y| returns shipments for a given date range
+[/api/internationals/shipments/quote](#get-quote) | PUT || returns quotation
 
 
 ## [Prerequisites](#prerequisites)
@@ -56,7 +56,7 @@ Once the Consignee address is validated, this object can then be used to create 
 
 
 
-### Minimum Information Required to ship internationally
+### [Minimum Information Required to ship internationally](#minimum-info-to-ship)
 The following is the minimum amount of information required to create a shipment. All fields below are mandatory. 
 
 #### Shipping a Document
@@ -115,9 +115,8 @@ The following is the minimum amount of information required to create a shipment
 }
 ```
 
-**productType** One of the available [Shipment Product Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-Product-Types)
 
-**attachments.fileTypeId** One of the available [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-File-Types)
+**productType** One of the available [Shipment Product Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-Product-Types)
 
 
 ## [Address Endpoints](#address-endpoints)
@@ -405,6 +404,9 @@ returns shipment object for given Id
 }
 ```
 
+**shipmentFiles.fileTypeId** One of the available [Shipment File Types](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Shipment-File-Types)
+
+
 ### [Shipment Files](#get-shipment-files)
 #### /api/internationals/shipments/\{id\}/files
 returns all files for a given shipment, exluding the binary content.
@@ -449,3 +451,27 @@ returns a specific file a given shipment, including the binary content.
     }
 }
 ```
+
+
+### [Get By Date Range](#get-by-date-range)
+#### /api/consignments?from=\{from\}&to=\{to\}
+
+The format for the from and to query params is YYYYMMDD, e.g. for consignments between the 1st and 3rd of August 2018, the query string would be _/api/consignments?from=20180801&to=20180603_
+
+
+### [Get Quote](#get-quote) 
+#### /api/internationals/shipments/quote (PUT)
+
+Passing up the same model as required by the [minimum Information Required to ship internationally](#[Minimum Information Required to ship internationally](#minimum-info-to-ship)) will return the following response
+
+##### Response Object
+```json
+{
+    "data": {
+        "currencyCode": "AUD",
+        "price": 0.0,
+        "tax": 0.0,
+        "total": 0.0
+    }
+}
+``` 
