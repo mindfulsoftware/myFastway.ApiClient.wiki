@@ -7,12 +7,14 @@
     * [Collections](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Collections)
   * Products
     * [Resellers](https://github.com/mindfulsoftware/myFastway.ApiClient/wiki/Products%EA%9E%89-Resellers)
+    * [Returns](https://github.com/mindfulsoftware/myFastway.ApiClient/wiki/Products%EA%9E%89-Returns)
   * Endpoints
     * [Accounts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Accounts)
     * [Addresses](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Addresses)
     * [Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments)
     * [Consignments Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignment-Services)
     * [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Contacts)
+    * Internationals](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Internationals)
     * [My Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-My-Items)
     * [Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Track)
     * [Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Utils)
