@@ -14,7 +14,7 @@
     * [Consignments](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignments)
     * [Consignments Services](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Consignment-Services)
     * [Contacts](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Contacts)
-    * Internationals](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Internationals)
+    * [Internationals](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Internationals)
     * [My Items](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-My-Items)
     * [Track](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Track)
     * [Utils](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Utils)
