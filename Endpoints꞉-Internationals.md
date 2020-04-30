@@ -454,7 +454,7 @@ returns a specific file a given shipment, including the binary content.
 
 
 ### [Get By Date Range](#get-by-date-range)
-#### /api/consignments?from=\{from\}&to=\{to\}
+#### /api/internationals/shipments?from=\{from\}&to=\{to\}
 
 The format for the from and to query params is YYYYMMDD, e.g. for consignments between the 1st and 3rd of August 2018, the query string would be _/api/consignments?from=20180801&to=20180603_
 
