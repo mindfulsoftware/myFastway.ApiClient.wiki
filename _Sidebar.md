@@ -6,6 +6,7 @@
     * [Address Validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation)
     * [Collections](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Collections)
   * Products
+    * [Collections](https://github.com/mindfulsoftware/myFastway.ApiClient/wiki/Products%EA%9E%89-Collections)
     * [Resellers](https://github.com/mindfulsoftware/myFastway.ApiClient/wiki/Products%EA%9E%89-Resellers)
     * [Returns](https://github.com/mindfulsoftware/myFastway.ApiClient/wiki/Products%EA%9E%89-Returns)
   * Endpoints
