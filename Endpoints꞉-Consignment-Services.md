@@ -40,5 +40,4 @@ Consignment level services are mandatory by nature and applied automatically to 
 An array of items may be returned for a given service.  Each Item will have a price / cost associated with it.  An example of a collection that may be returned are Delivery options e.g:
 * ATL - Authority to Leave
 * SIG - Signature Required
-* SEC - Secure Signature
 
