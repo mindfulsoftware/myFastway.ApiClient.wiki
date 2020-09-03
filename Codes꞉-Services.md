@@ -7,7 +7,6 @@ Opt-In Services are assigned by your Regional Franchise.  The available Opt-In S
 Service Item Code | Description
 |:-----|:----|
  ATL | Leave at Door
- SEC | Signature Required
  SIG | Standard Service
 
 
@@ -17,7 +16,6 @@ Service Item Code | Description
 Service Item Code | Description
 |:-----|:----|
  ATL | Leave at Door
- SEC | Signature Required
 
 ## Mandatory Services
 Mandatory Services are automatically applied to either a Consignment as a whole, or an item within that consignment.  The Mandatory Services by country are:
