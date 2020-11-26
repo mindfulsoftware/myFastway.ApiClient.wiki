@@ -4,7 +4,7 @@ Endpoint  | Verb | Paging | Description
 --------- |--------|:------:|------------
 [/api/addresses/localities](#localities) | GET|Y| returns all localities
 /api/addresses/localities/{locality}/postalcodes | GET|| returns all postcodes for a given locality
-/api/addresses/postalcodes/{postalcode}/localities GET|| returns all localities for a given postal code
+/api/addresses/postalcodes/{postalcode}/localities | GET|| returns all localities for a given postal code
 [/api/addresses/serviced-by](#serviced-by) | POST|| returns Franchise and Courier information for a given address
 [/api/addresses/validate](#validate) | POST|| validates and geocodes a given address
 
