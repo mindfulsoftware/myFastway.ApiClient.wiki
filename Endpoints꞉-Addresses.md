@@ -6,7 +6,7 @@ Endpoint  | Verb | Paging | Description
 /api/addresses/localities/{locality}/postalcodes | GET|| returns all postcodes for a given locality
 /api/addresses/postalcodes/{postalcode}/localities| GET|| returns all localities for a given postal code
 [/api/addresses/serviced-by](#serviced-by) | POST|| returns Franchise and Courier information for a given address
-/api/addresses/validate | POST|| validates and geocodes a given address
+[/api/addresses/validate](#validate) | POST|| validates and geocodes a given address
 
 
 ### localities
@@ -108,7 +108,7 @@ When delivery is into an onforward area, Fastway are arranging the delivery via 
 
 
 
-### Validate
+### [Validate](#validate)
 When creating a consignment (or new contact as part of a consignment) the from and to addresses have to be considered valid (see [address validation](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Address-Validation))
 
 #### Request
