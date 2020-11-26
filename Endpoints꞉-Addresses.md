@@ -5,7 +5,7 @@ Endpoint  | Verb | Paging | Description
 /api/addresses/localities | GET|Y| returns all localities
 /api/addresses/localities/{locality}/postalcodes | GET|| returns all postcodes for a given locality
 /api/addresses/postalcodes/{postalcode}/localities| GET|| returns all localities for a given postal code
-/api/addresses/serviced-by | POST|| returns Franchise and Courier information for a given address
+[/api/addresses/serviced-by](#serviced-by) | POST|| returns Franchise and Courier information for a given address
 /api/addresses/validate | POST|| validates and geocodes a given address
 
 
@@ -53,7 +53,7 @@ Endpoint  | Verb | Paging | Description
 ```
 
 
-### Serviced-By
+### [Serviced-By](#serviced-by)
 Once an address is validated, a call can be made to check whether that address is serviced by Fastway.  It is possible to have a valid address which is in a location not currently covered by our network
 
 #### Request 
