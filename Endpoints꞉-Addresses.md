@@ -2,14 +2,14 @@
 
 Endpoint  | Verb | Paging | Description
 --------- |--------|:------:|------------
-/api/addresses/localities | GET|Y| returns all localities
-/api/addresses/localities/{locality}/postalcodes | GET|| returns all postcodes for a given locality
-/api/addresses/postalcodes/{postalcode}/localities| GET|| returns all localities for a given postal code
+[/api/addresses/localities](#localities) | GET|Y| returns all localities
+[/api/addresses/localities/{locality}/postalcodes](#postalcodes-uri) | GET|| returns all postcodes for a given locality
+[/api/addresses/postalcodes/{postalcode}/localities](#localities-uri)| GET|| returns all localities for a given postal code
 [/api/addresses/serviced-by](#serviced-by) | POST|| returns Franchise and Courier information for a given address
 [/api/addresses/validate](#validate) | POST|| validates and geocodes a given address
 
 
-### localities
+### [localities](#localities)
 #### /api/addresses/localities
 ##### Response
 ```json
@@ -24,7 +24,7 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-#### /api/addresses/localities/{locality}/postalcodes
+#### [/api/addresses/localities/{locality}/postalcodes](#postalcodes-uri)
 ##### Response
 ```json
 {
@@ -35,7 +35,7 @@ Endpoint  | Verb | Paging | Description
 }
 ```
 
-#### /api/addresses/postalcodes/{postalcode}/localities
+#### [/api/addresses/postalcodes/{postalcode}/localities](#localities-uri)
 ##### Response
 ```json
 {
