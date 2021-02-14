@@ -157,7 +157,7 @@ Returns all Countries (or specific Country if countryCode supplied)
 
 
 ### [Cities](#cities)
-#### /api/internationals/addresses/countries/\{countryCode\}/cities&PageNumber=0
+#### /api/internationals/addresses/countries/\{countryCode\}/cities?PageNumber=0
 #### /api/internationals/addresses/countries/\{countryCode\}/cities?startsWith=\{startsWith\}&PageNumber=0
 Returns all Cities for a given Country, the result set can be narrowed by providing a **startsWith** with a minimum of 2 characters
 
