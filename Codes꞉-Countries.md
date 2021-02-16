@@ -102,7 +102,6 @@ IE | Ireland
 IL | Israel
 IM | Isle of Man
 IN | India
-IO | 
 IQ | Iraq
 IR | Iran
 IS | Iceland
