@@ -282,6 +282,9 @@ Note: It is recommended that all new address are [validated](#address-validation
 }
 ```
 
+**to.country** One of the available [Country Codes](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Countries) e.g. for New Zealand use 'NZ'
+
+
 #### With known Consignee Request
 
 This request will use a previously saved contact using the **ContactId** provided
