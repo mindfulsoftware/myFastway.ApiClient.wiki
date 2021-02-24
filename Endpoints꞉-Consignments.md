@@ -48,7 +48,6 @@ The following is the minimum amount of information required to create a consignm
   "Items": [
     {
       "Quantity": 0,
-      "Reference": "",
       "PackageType": "P",
       "WeightDead": 0,
       "WeightCubic": 0,
