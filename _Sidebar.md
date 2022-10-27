@@ -1,4 +1,4 @@
-![MyFastway](https://myfastway.com.au/assets/common/github-sidebar-logo.png)
+![Aramex](https://myfastway.com.au/assets/common/github-sidebar-logo.png)
 
   * [Home](/mindfulsoftware/myFastway.ApiClient/wiki)
   * Principles
