@@ -1,5 +1,3 @@
-![Aramex](https://myfastway.com.au/assets/common/github-sidebar-logo.png)
-
   * [Home](/mindfulsoftware/myFastway.ApiClient/wiki)
   * Principles
     * [Authentication](/mindfulsoftware/myFastway.ApiClient/wiki/Principles%EA%9E%89-Authentication)
