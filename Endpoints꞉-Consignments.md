@@ -19,9 +19,10 @@ Endpoint  | Verb | Paging | Description
 [/api/consignments/quote](#quote) | POST|| returns quote
 [/api/consignments](#consign) | POST|| create new consignments
 /api/consignments/deleted-reasons | GET|| gets the deleted reason id's
+[/api/consignments/\{id\}/files/document-types](#file-upload) | POST || uploads a document of a given type to a consignment
+[/api/consignments/\{id\}/pickup-details](#pickup-details) | POST || updates the collection details for a given id
 [/api/consignments/\{id}/reason/\{deleteReasonId}](#delete) | DELETE|| deletes a consignment with a given reason
 [/api/consignments/\{id\}/undelete](#undelete) | PUT|| restores a deleted consignment
-[/api/consignments/\{id\}/pickup-details](#pickup-details) | POST || updates the collection details for a given id
 
 
 ## [Quick Start](#quick-start)
@@ -523,9 +524,19 @@ Deletes a consignment for the given reason (see below)
   ]
 }
 ```
+
 ### [Undelete](#undelete)
 #### /api/consignments/\{id\}/undelete
 Restores a deleted consignment
+
+
+### [File Upload](#file-upload)
+#### /api/consignments/\{id\}/files/document-types/\{documentTypeId\}
+Uploads a document of a given [Document Type](/mindfulsoftware/myFastway.ApiClient/wiki/Codes%EA%9E%89-Document-Types) to an exsting consigment.  The post should be of a *multipart/form-data* type, adding to the files collection (see below)
+
+![postman file upload](https://identity.fastway.org/images/wiki/consignment-file-upload.png)
+
+
 
 ### [Pickup Details](#pickup-details)
 #### /api/consignments/\{id\}/pickup-details
