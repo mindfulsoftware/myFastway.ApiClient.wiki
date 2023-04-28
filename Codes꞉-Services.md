@@ -1,6 +1,12 @@
 ## Opt-In Services
 Opt-In Services are assigned by your Regional Franchise.  The available Opt-In Services by country are:
 
+### [Priority Service](#priority-service)
+##### Service Code: PRIORITY
+
+Service Item Code | Description
+|:-----|:----|
+ PRIORITY| Priority
 
 ### [Delivery Options](#delivery-options)
 #### Australia
