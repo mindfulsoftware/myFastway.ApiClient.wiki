@@ -488,6 +488,76 @@ The quote end point accepts a consignment object in one of the shapes provided a
 **items.productType** The type of product being quoted on.  This is either **labels** (which includes labels and satchels) or **service** which is a mandatory service associated with item e.g. an on-forward / rural service
 
 
+### [Quote (Version 2)](#quote)
+#### /api/consignments/quote?api-version=2
+**locationDetailsKey**  The cache key returned from the [Location](/mindfulsoftware/myFastway.ApiClient/wiki/Endpoints%EA%9E%89-Location) endpoint
+
+#### Request Object
+```json
+{
+    "LocationDetailsKey": "{{locationDetailsKey}}",
+	"Items": [
+		{
+			"Quantity": 1,
+			"Reference": "",
+			"PackageType": "P",
+			"WeightDead": 1,
+			"Length": 1,
+			"Width": 1,
+			"Height": 1
+		},
+		{
+			"Quantity": 1,
+			"Reference": "",
+			"PackageType": "",
+			"SatchelSize": "A4"
+		}
+	],
+	"Services": []
+}
+```
+#### Response Object
+An array of quote objects are returned, 1 for each SLA Service available, e.g. if both Economy and Priority services are available, 2 quotes will be returned in the array
+```json
+{
+    "data": [
+        {
+            "sla": {
+                "sLACode": "",
+                "sLAName": "",
+                "sLADays": 0,
+                "sLADescription": "",
+            },
+            "price": 0.0,
+            "tax": 0.0,
+            "total": 0.0,
+            "items": [
+                {
+                    "productType": "Labels",
+                    "description": "Parcel of 1kg dead, 0.10kg cubic (1cm x 1cm x 1cm)",
+                    "quantity": 1,
+                    "itemPrice": 0.0,
+                    "price": 0.0,
+                    "tax": 0.0,
+                    "total": 0.0
+                },
+                {
+                    "productType": "Labels",
+                    "description": "A4 satchel",
+                    "quantity": 1,
+                    "itemPrice": 0.0,
+                    "price": 0.0,
+                    "tax": 0.0,
+                    "total": 0.0
+                }
+            ]
+        }
+    ]
+ }
+```
+
+**sla** (Nullable) The service (Economy, Priority) available 
+
 ### [Consign](#consign)
 #### Request Object
 The consign end point accepts a [Request Object](#request-objects)
