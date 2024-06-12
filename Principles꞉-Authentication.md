@@ -1,8 +1,9 @@
 ## Endpoint
 
-Endpoint  | Verb | Paging | Description
-:-------- |--------|:------:|:-----------
-https://identity.fastway.org/connect/token | POST|| returns bearer token
+Country | Endpoint  | Verb | Paging | Description
+:------:|:-------- |--------|:------:|:-----------
+AU | https://identity.fastway.org/connect/token | POST|| returns bearer token
+NZ | https://identity.aramexconnect.co.nz/connect/token | POST|| returns bearer token
 
 
 To obtain a token, you will require a client_Id, secret and scope to authenticate
@@ -16,7 +17,7 @@ To obtain a token, you will require a client_Id, secret and scope to authenticat
 country| scope | 
 :----- |:------|
 Australia | fw-fl2-api-au
-New Zealand | fw-fl2-api-nz
+New Zealand | ac-api-nz
 
 ## Recommended practice for authentication 
 
