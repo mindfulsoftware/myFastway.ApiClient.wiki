@@ -8,9 +8,9 @@ ZA | https://identity.myfastway.co.za/connect/token | POST|| returns bearer toke
 
 To obtain a token, you will require a client_Id, secret and scope to authenticate
 
-**client_id:** obtained from myfastway website under Admin | API
+**client_id:** obtained from the website under Admin | API
 
-**secret:** obtained from myfastway website under Admin | API
+**secret:** obtained from the website under Admin | API
 
 **scope:** is determined by country
 
