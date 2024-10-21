@@ -337,6 +337,7 @@ The following is the repsonse object returned from **/api/consignments/\{id}**
         "height": 0.00,
         "weightCubic": 0.0,
         "label": "",
+        "labelExternal": "",
         "price": 0.000000,
         "tax": 0.000000,
         "total": 0.000000,
@@ -374,6 +375,8 @@ The following is the repsonse object returned from **/api/consignments/\{id}**
 **items.width** - The width of the parcel (cm)
 
 **items.height** - The height of the parcel (cm)
+
+**items.labelExternal** - customer provided alias label (requires approval from commercial and integrations)
 
 **instructionsPublic** (length: 500) Special Instructions, which a printed on the label. Note: Only the first 150 characters will be printed on the label
 
