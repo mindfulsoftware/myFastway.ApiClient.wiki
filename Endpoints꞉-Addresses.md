@@ -6,6 +6,7 @@ Endpoint  | Verb | Paging | Description
 [/api/addresses/localities/{locality}/postalcodes](#localities-postcodes) | GET|| returns all postcodes for a given locality
 [/api/addresses/postalcodes/{postalcode}/localities](#postcodes-localities) | GET|| returns all localities for a given postal code
 [/api/addresses/serviced-by](#serviced-by) | POST|| returns Franchise and Courier information for a given address
+[/api/addresses/agents/near-by](#agents-nearby) | POST|| returns Service Agents for a given address
 [/api/addresses/validate](#validate) | POST|| validates and geocodes a given address
 
 
@@ -105,6 +106,70 @@ When delivery is into an onforward area, Fastway are arranging the delivery via 
 **SubDepot** - Within New Zealand, there a localised smaller depots. This is populated with the SubDepot code, if one is to be used for the delivery
 
 
+### [Agents Nearby](#agents-nearby)
+By passing an address, nearby Service Agents will be returned.
+
+#### Request 
+```json
+{
+  "streetAddress": "",
+  "locality": "",
+  "stateOrProvince": "",
+  "postalCode": "",
+  "country": "AU"
+}
+```
+
+#### Response
+```json
+{
+    "identifier": "",
+    "storeName": "",
+    "tradingHours": "",
+    "streetAddress": "",
+    "locality": "",
+    "state": "",
+    "lat": 0,
+    "lng": 0,
+    "maxWeightDead": 0,
+    "singleDimensionLimit": 0,
+    "dimensionCombinedMax": 0,
+    "collectionsEnabled": true,
+    "dropOffEnabled": true,
+    "returnsEnabled": true,
+    "distanceInMetres": 0,
+}
+```
+
+**identifier** - The Service Agents unique identitfier
+
+**storeName** - The Service Agents Store name
+
+**tradingHours** - The Service Agents trading hours
+
+**streetAddress** - The street address of the Service Agents address
+
+**locality** - The Suburb / Locality of the Service Agents address
+
+**state** - The State of the Service Agents address
+
+**lat** - The latitude of the Service Agent
+
+**lng** - The longitude of the Service Agent
+
+**maxWeightDead** - The maximum dead weight accepted
+
+**singleDimensionLimit** - The maximum of a single dimension (length, width or height) accepted
+
+**dimensionCombinedMax** - The maximum of the length, width and height added 
+
+**collectionsEnabled** - The Service Agent is accepting collections
+
+**dropOffEnabled** - The Service Agent is accepting drop offs 
+
+**returnsEnabled** - The Service Agent is accepting returns
+
+**distanceInMetres** - The distance to the store (metres) from the address provided
 
 
 
