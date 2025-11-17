@@ -23,7 +23,8 @@ Endpoint  | Verb | Paging | Description
     ]
 }
 ```
-#### [/api/addresses/localities/{locality}/postalcodes](#localities-postcodes)
+### [localities-postcodes](#localities-postcodes)
+#### /api/addresses/localities/{locality}/postalcodes
 ##### Response
 ```json
 {
@@ -33,8 +34,8 @@ Endpoint  | Verb | Paging | Description
     ]
 }
 ```
-
-#### [/api/addresses/postalcodes/{postalcode}/localities](#postcodes-localities)
+### [postcodes-localities](#postcodes-localities)
+#### /api/addresses/postalcodes/{postalcode}/localities
 ##### Response
 ```json
 {
