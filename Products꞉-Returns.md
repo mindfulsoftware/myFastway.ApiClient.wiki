@@ -29,6 +29,7 @@ By supplying new weights, dimensions and item reference to the model, the origin
   "returningLabel": "AA0000000001",
   "Items": [
       {
+          "Quantity": 0,
           "Reference": "",
           "WeightDead": 0,
           "WeightCubic": 0,
