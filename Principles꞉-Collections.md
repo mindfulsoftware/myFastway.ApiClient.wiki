@@ -6,7 +6,7 @@ When consigning, a default **PickupTypeId** and **PickupDetails** property are a
 {
   "pickupTypeId": 1,
   "pickupDetails": {
-      "preferredPickupDate": "yyyy-MM-ddTHH:mm:ss",
+      "preferredPickupDate": "yyyy-MM-dd",
       "preferredPickupCycleId" : 0
   }
 }
