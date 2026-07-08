@@ -421,8 +421,8 @@ The format for the from and to query params is YYYYMMDD, e.g. for consignments b
 #### /api/consignments/\{id\}/labels/\{label\}?pageSize=\{pageSize\}
 
 #### Request parameters
-* pageSize=A4 (default) - page size will be A4 with 4 labels per page
-* pageSize=4x6 - page size will be 4x6 inch, with one label per page
+* pageSize=A4  - page size will be A4 with 4 labels per page
+* pageSize=4x6 (default) - page size will be 4x6 inch, with one label per page
 #### Response Object
 Getting labels returns a byte array of a pdf file containing the labels
 
